@@ -24,6 +24,11 @@
   .scroll{overflow-x:auto}
   .hero{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
   .hero .big{font-size:34px;font-weight:700;letter-spacing:-.02em;color:var(--bad)}
+  #maccies{border-color:#f5b800;background:linear-gradient(135deg,#fff4cc,#ffe08a);color:#3a2a00}
+  @media (prefers-color-scheme:dark){#maccies{background:linear-gradient(135deg,#4a3a05,#33280a);color:#ffe9a8}}
+  #maccies h2{color:inherit;opacity:.75}
+  #maccies .big{font-size:34px;font-weight:700;letter-spacing:-.02em}
+  #maccies .sub{color:inherit;opacity:.75}
   .pill{display:inline-block;background:var(--bad);color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:600}
   .bars div{display:flex;align-items:center;gap:10px;margin:5px 0}
   .bars .n{width:150px;flex:none;overflow:hidden;text-overflow:ellipsis}
@@ -41,6 +46,8 @@
   <div class="sub" id="sub">Loading…</div>
   <div id="err"></div>
 
+  <section id="maccies"></section>
+
   <section id="latest"></section>
 
   <section>
@@ -49,7 +56,7 @@
   </section>
 
   <section>
-    <h2>Wall of shame – weekly losers</h2>
+    <h2>Wall of shame – who owes what</h2>
     <div class="bars" id="bars"></div>
   </section>
 
@@ -60,7 +67,7 @@
   </section>
 
   <section>
-    <h2>Net points per gameweek</h2>
+    <h2>Cumulative points by gameweek</h2>
     <div class="scroll"><svg id="chart" width="940" height="320" viewBox="0 0 940 320"></svg></div>
     <div class="legend" id="legend"></div>
   </section>
@@ -68,7 +75,8 @@
 
 <script>
 const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const FINE = 5; // £ per gameweek loss
+const esc =s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 fetch('data/league.json?' + Date.now()).then(r => r.json()).then(render)
   .catch(e => { $('err').textContent = 'Could not load data: ' + e; });
@@ -79,6 +87,14 @@ function render(d) {
   document.title = d.league + ' – League Dashboard';
   $('title').textContent = d.league;
   $('sub').textContent = `Through GW${d.last_finished_gw} · updated ${new Date(d.updated).toLocaleString()}`;
+
+  // Buying the Maccies = last place in the league
+  const minTotal = Math.min(...d.managers.map(m => m.net_total));
+  const last_place = d.managers.filter(m => m.net_total === minTotal);
+  const second = d.managers.filter(m => m.net_total > minTotal).map(m => m.net_total).sort((a, b) => a - b)[0];
+  $('maccies').innerHTML = `<h2>🍔 Buying the Maccies</h2><div class="hero">
+    <div class="big">🍔 ${esc(last_place.map(m => m.manager).join(' & '))}</div>
+    <div class="sub">Last place on ${minTotal} pts${second ? ` · ${second - minTotal} behind the next manager` : ''}</div></div>`;
 
   // Latest loser
   const last = d.weeks[d.weeks.length - 1];
@@ -108,9 +124,10 @@ function render(d) {
   // Loss leaderboard
   const lb = [...d.managers].filter(m => m.losses).sort((a, b) => b.losses - a.losses || a.manager.localeCompare(b.manager));
   const max = lb[0] ? lb[0].losses : 1;
+  const pot = lb.reduce((s, m) => s + m.losses, 0) * FINE;
   $('bars').innerHTML = lb.map(m =>
-    `<div><span class="n">${esc(m.manager)}</span><span class="b" style="width:${m.losses / max * 55}%"></span><span class="c">${m.losses}</span></div>`).join('')
-    || '<div class="sub">No finished gameweeks yet.</div>';
+    `<div><span class="n">${esc(m.manager)}</span><span class="b" style="width:${m.losses / max * 55}%"></span><span class="c">£${m.losses * FINE} <span style="opacity:.7">(${m.losses} ${m.losses === 1 ? 'loss' : 'losses'})</span></span></div>`).join('')
+    + (lb.length ? `<div class="sub" style="margin-top:10px">Total pot: <b>£${pot}</b> · £${FINE} per gameweek loss</div>` : '<div class="sub">No finished gameweeks yet.</div>');
 
   // Week list
   $('weeks').innerHTML = `<tr><th>GW</th><th>Loser</th><th></th><th>Net</th><th>Hit</th><th>Winner</th><th>Net</th></tr>` +
@@ -124,20 +141,27 @@ function render(d) {
 }
 
 function drawChart(d, by) {
-  const W = 940, H = 320, L = 36, R = 12, T = 12, B = 26;
+  const W = 940, H = 320, L = 44, R = 12, T = 12, B = 26;
   const gws = d.weeks.map(w => w.gw);
   if (!gws.length) return;
-  const vals = d.managers.flatMap(m => Object.values(m.gws).map(g => g.net));
-  const lo = Math.floor(Math.min(...vals) / 10) * 10, hi = Math.ceil(Math.max(...vals) / 10) * 10;
+  // cumulative net points per manager
+  const cum = d.managers.map(m => {
+    let t = 0; const out = {};
+    gws.forEach(g => { if (m.gws[g]) { t += m.gws[g].net; out[g] = t; } });
+    return out;
+  });
+  const vals = cum.flatMap(o => Object.values(o));
+  const step = 100;
+  const lo = Math.floor(Math.min(...vals) / step) * step, hi = Math.ceil(Math.max(...vals) / step) * step;
   const x = gw => L + (gws.length === 1 ? 0 : (gw - gws[0]) / (gws[gws.length - 1] - gws[0]) * (W - L - R));
   const y = v => T + (hi - v) / (hi - lo) * (H - T - B);
   const pal = ['#6366f1','#f59e0b','#10b981','#ef4444','#06b6d4','#a855f7','#84cc16','#ec4899','#14b8a6','#f97316','#3b82f6','#eab308','#8b5cf6','#22c55e','#f43f5e','#0ea5e9','#d946ef','#64748b'];
   let s = '';
-  for (let v = lo; v <= hi; v += 20) s += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".1"/><text x="${L - 6}" y="${y(v) + 3}" text-anchor="end">${v}</text>`;
+  for (let v = lo; v <= hi; v += step) s += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".1"/><text x="${L - 6}" y="${y(v) + 3}" text-anchor="end">${v}</text>`;
   gws.forEach(g => s += `<text x="${x(g)}" y="${H - 8}" text-anchor="middle">${g}</text>`);
   d.managers.forEach((m, i) => {
-    const pts = gws.filter(g => m.gws[g]).map(g => `${x(g)},${y(m.gws[g].net)}`).join(' ');
-    s += `<polyline points="${pts}" fill="none" stroke="${pal[i % pal.length]}" stroke-width="1.6" opacity=".85"><title>${esc(m.manager)}</title></polyline>`;
+    const pts = gws.filter(g => cum[i][g] !== undefined).map(g => `${x(g)},${y(cum[i][g])}`).join(' ');
+    s += `<polyline points="${pts}" fill="none" stroke="${pal[i % pal.length]}" stroke-width="1.6" opacity=".85"><title>${esc(m.manager)}: ${vals.length ? cum[i][gws[gws.length - 1]] : ''}</title></polyline>`;
   });
   $('chart').innerHTML = s;
   $('legend').innerHTML = d.managers.map((m, i) => `<span><i style="background:${pal[i % pal.length]}"></i>${esc(m.manager)}</span>`).join('');
