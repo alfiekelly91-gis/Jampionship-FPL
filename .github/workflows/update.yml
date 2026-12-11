@@ -2,7 +2,7 @@ name: Update data and deploy
 
 on:
   schedule:
-    - cron: "0 7 * * 2" # Tuesdays 07:00 UTC, after the weekend/midweek GW has finished
+    - cron: "0 7 * * *" # daily 07:00 UTC; the script only changes data once FPL marks a GW finished
   workflow_dispatch: # manual "Run workflow" button
   push:
     branches: [main]
