@@ -17,7 +17,7 @@
   table{width:100%;border-collapse:collapse}
   th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
   th{font-size:12px;color:var(--mute);font-weight:600;cursor:default}
-  th:nth-child(-n+3),td:nth-child(-n+3){text-align:left}
+  th.l,td.l{text-align:left}
   tr:last-child td{border-bottom:0}
   .team{color:var(--mute);font-size:12px}
   .up{color:var(--good)}.down{color:var(--bad)}
@@ -39,6 +39,20 @@
   .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
   svg text{fill:var(--mute);font-size:10px}
   #err{color:var(--bad)}
+  @media (max-width:640px){
+    body{font-size:14px}
+    main{padding:14px 10px 48px}
+    h1{font-size:22px}
+    section{padding:12px 12px;margin-top:12px;border-radius:10px}
+    th,td{padding:7px 5px}
+    .hm{display:none}
+    td.wrap{white-space:normal;line-height:1.25}
+    #maccies .big,.hero .big,#worstname .big{font-size:24px;line-height:1.15}
+    .hero{gap:6px 12px}
+    .bars .n{width:104px;font-size:13px}
+    .bars .b{max-width:30%}
+    .legend{font-size:11px;gap:3px 10px}
+  }
 </style>
 </head>
 <body>
@@ -71,7 +85,7 @@
 
   <section>
     <h2>Cumulative points by gameweek</h2>
-    <div class="scroll"><svg id="chart" width="940" height="320" viewBox="0 0 940 320"></svg></div>
+    <div class="scroll"><svg id="chart" width="940" height="320"></svg></div>
     <div class="legend" id="legend"></div>
   </section>
 </main>
@@ -122,13 +136,13 @@ function render(d) {
   // Standings by net total
   const rows = [...d.managers].sort((a, b) => b.net_total - a.net_total);
   const officialPos = Object.fromEntries(d.standings_order.map((id, i) => [id, i + 1]));
-  $('table').innerHTML = `<tr><th>#</th><th>Manager</th><th>Team</th><th>Net pts</th><th>Hits</th><th>Last GW</th><th>Losses</th></tr>` +
+  $('table').innerHTML = `<tr><th class="l">#</th><th class="l">Manager</th><th class="l hm">Team</th><th>Pts</th><th class="hm">Hits</th><th>GW${d.last_finished_gw}</th><th>Losses</th></tr>` +
     rows.map((m, i) => {
       const lg = m.gws[d.last_finished_gw];
       const diff = officialPos[m.id] - (i + 1);
       const arrow = diff ? ` <span class="${diff > 0 ? 'up' : 'down'}" title="vs official FPL position">${diff > 0 ? '▲' : '▼'}${Math.abs(diff)}</span>` : '';
-      return `<tr><td>${i + 1}${arrow}</td><td>${esc(m.manager)}</td><td class="team">${esc(m.team)}</td>
-        <td><b>${m.net_total}</b></td><td>${m.hits_total ? '−' + m.hits_total : '0'}</td>
+      return `<tr><td class="l">${i + 1}${arrow}</td><td class="l wrap">${esc(m.manager)}</td><td class="l team hm">${esc(m.team)}</td>
+        <td><b>${m.net_total}</b></td><td class="hm">${m.hits_total ? '−' + m.hits_total : '0'}</td>
         <td>${lg ? lg.net : '–'}</td><td>${m.losses}</td></tr>`;
     }).join('');
 
@@ -141,18 +155,22 @@ function render(d) {
     + (lb.length ? `<div class="sub" style="margin-top:10px">Total pot: <b>£${pot}</b> · £${FINE} per gameweek loss</div>` : '<div class="sub">No finished gameweeks yet.</div>');
 
   // Week list
-  $('weeks').innerHTML = `<tr><th>GW</th><th>Loser</th><th></th><th>Net</th><th>Hit</th><th>Winner</th><th>Net</th></tr>` +
+  $('weeks').innerHTML = `<tr><th class="l">GW</th><th class="l">Loser</th><th>Net</th><th class="hm">Hit</th><th class="l">Winner</th><th>Net</th></tr>` +
     [...d.weeks].reverse().map(w => {
       const hit = by[w.losers[0]].gws[w.gw].hit;
-      return `<tr><td>${w.gw}</td><td class="down">${esc(w.losers.map(name).join(' & '))}</td><td></td>
-        <td>${w.loser_net}</td><td>${hit ? '−' + hit : ''}</td><td class="up">${esc(w.winners.map(name).join(' & '))}</td><td>${w.winner_net}</td></tr>`;
+      return `<tr><td class="l">${w.gw}</td><td class="l wrap down">${esc(w.losers.map(name).join(' & '))}</td>
+        <td>${w.loser_net}</td><td class="hm">${hit ? '−' + hit : ''}</td><td class="l wrap up">${esc(w.winners.map(name).join(' & '))}</td><td>${w.winner_net}</td></tr>`;
     }).join('');
 
   drawChart(d, by);
+  let lastW = innerWidth;
+  addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; drawChart(d, by); } });
 }
 
 function drawChart(d, by) {
-  const W = 940, H = 320, L = 44, R = 12, T = 12, B = 26;
+  const box = $('chart').parentElement.clientWidth || 940;
+  const W = Math.max(280, box), H = W < 500 ? 260 : 320, L = 40, R = 10, T = 12, B = 26;
+  $('chart').setAttribute('width', W); $('chart').setAttribute('height', H); $('chart').setAttribute('viewBox', `0 0 ${W} ${H}`);
   const gws = d.weeks.map(w => w.gw);
   if (!gws.length) return;
   // cumulative net points per manager
