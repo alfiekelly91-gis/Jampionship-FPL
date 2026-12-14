@@ -1,6 +1,6 @@
 {
  "league": "Jampionship",
- "updated": "2026-12-13T22:22:28+00:00",
+ "updated": "2026-12-14T18:10:16+00:00",
  "current_gw": 15,
  "last_finished_gw": 14,
  "standings_order": [
@@ -118,6 +118,8 @@
      "bench": 10
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 912,
    "hits_total": 0,
    "losses": 0
@@ -216,6 +218,8 @@
      "bench": 11
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 885,
    "hits_total": 0,
    "losses": 0
@@ -315,6 +319,17 @@
      "bench": 5
     }
    },
+   "transfers": [
+    {
+     "out": "Rogers",
+     "in": "Szoboszlai"
+    },
+    {
+     "out": "Palmer",
+     "in": "Wirtz"
+    }
+   ],
+   "current_hit": 0,
    "net_total": 886,
    "hits_total": 0,
    "losses": 0
@@ -412,6 +427,8 @@
      "bench": 10
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 833,
    "hits_total": 0,
    "losses": 1
@@ -510,6 +527,8 @@
      "bench": 13
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 832,
    "hits_total": 0,
    "losses": 1
@@ -608,6 +627,8 @@
      "bench": 22
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 814,
    "hits_total": 0,
    "losses": 0
@@ -705,6 +726,8 @@
      "bench": 11
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 825,
    "hits_total": 0,
    "losses": 0
@@ -802,6 +825,8 @@
      "bench": 15
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 833,
    "hits_total": 4,
    "losses": 0
@@ -901,6 +926,8 @@
      "bench": 23
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 817,
    "hits_total": 4,
    "losses": 0
@@ -1000,6 +1027,8 @@
      "bench": 8
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 814,
    "hits_total": 0,
    "losses": 0
@@ -1098,6 +1127,13 @@
      "bench": 15
     }
    },
+   "transfers": [
+    {
+     "out": "N.Jackson",
+     "in": "Calvert-Lewin"
+    }
+   ],
+   "current_hit": 0,
    "net_total": 825,
    "hits_total": 0,
    "losses": 0
@@ -1196,6 +1232,45 @@
      "bench": 11
     }
    },
+   "transfers": [
+    {
+     "out": "Trafford",
+     "in": "Lammens"
+    },
+    {
+     "out": "Vuskovic",
+     "in": "Diop"
+    },
+    {
+     "out": "N.Jackson",
+     "in": "Kusi-Asare"
+    },
+    {
+     "out": "Isak",
+     "in": "Haaland"
+    },
+    {
+     "out": "Muharemovi\u0107",
+     "in": "Jair Cunha"
+    },
+    {
+     "out": "Gro\u00df",
+     "in": "Gibbs-White"
+    },
+    {
+     "out": "\u00d8degaard",
+     "in": "B.Fernandes"
+    },
+    {
+     "out": "Calvert-Lewin",
+     "in": "Mateta"
+    },
+    {
+     "out": "Tavernier",
+     "in": "Rudoni"
+    }
+   ],
+   "current_hit": 0,
    "net_total": 790,
    "hits_total": 4,
    "losses": 1
@@ -1295,6 +1370,37 @@
      "bench": 17
     }
    },
+   "transfers": [
+    {
+     "out": "Isak",
+     "in": "Thiago"
+    },
+    {
+     "out": "Cherki",
+     "in": "Tavernier"
+    },
+    {
+     "out": "Gro\u00df",
+     "in": "Gibbs-White"
+    },
+    {
+     "out": "Manzambi",
+     "in": "Lewis-Potter"
+    },
+    {
+     "out": "Rogers",
+     "in": "Wirtz"
+    },
+    {
+     "out": "N.Williams",
+     "in": "Vuskovic"
+    },
+    {
+     "out": "Trafford",
+     "in": "Verbruggen"
+    }
+   ],
+   "current_hit": 0,
    "net_total": 788,
    "hits_total": 12,
    "losses": 0
@@ -1393,6 +1499,17 @@
      "bench": 10
     }
    },
+   "transfers": [
+    {
+     "out": "Virgil",
+     "in": "Van Hecke"
+    },
+    {
+     "out": "Kusi-Asare",
+     "in": "McBurnie"
+    }
+   ],
+   "current_hit": 0,
    "net_total": 760,
    "hits_total": 0,
    "losses": 1
@@ -1492,6 +1609,8 @@
      "bench": 16
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 737,
    "hits_total": 0,
    "losses": 3
@@ -1591,6 +1710,13 @@
      "bench": 10
     }
    },
+   "transfers": [
+    {
+     "out": "N.Jackson",
+     "in": "Mateta"
+    }
+   ],
+   "current_hit": 0,
    "net_total": 751,
    "hits_total": 0,
    "losses": 2
@@ -1690,6 +1816,8 @@
      "bench": 8
     }
    },
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 695,
    "hits_total": 44,
    "losses": 2
@@ -1785,6 +1913,13 @@
      "bench": 21
     }
    },
+   "transfers": [
+    {
+     "out": "Calafiori",
+     "in": "Gabriel"
+    }
+   ],
+   "current_hit": 0,
    "net_total": 702,
    "hits_total": 40,
    "losses": 4
