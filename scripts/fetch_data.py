@@ -45,6 +45,7 @@ def main():
             break
         page += 1
     league_name = s["league"]["name"]
+    players = {p["id"]: p["web_name"] for p in boot["elements"]}
 
     managers = {}
     for r in standings:
@@ -64,6 +65,15 @@ def main():
             "team": r["entry_name"],
             "chips": {c["event"]: c["name"] for c in hist["chips"]},
             "gws": gws,
+            "transfers": [
+                {"out": players[t["element_out"]], "in": players[t["element_in"]]}
+                for t in get(f"/entry/{r['entry']}/transfers/")
+                if t["event"] == current_gw
+            ],
+            # hit for the current GW, which may not be finished yet
+            "current_hit": next(
+                (g["event_transfers_cost"] for g in hist["current"] if g["event"] == current_gw), 0
+            ),
         }
         time.sleep(0.3)
 
@@ -105,6 +115,15 @@ def main():
         "weeks": weeks,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    # Leave the file alone if only the timestamp would change (avoids empty commits)
+    if OUT.exists():
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+        new = json.loads(json.dumps(data))
+        old.pop("updated", None)
+        new.pop("updated", None)
+        if old == new:
+            print("No changes")
+            return
     OUT.write_text(json.dumps(data, indent=1), encoding="utf-8")
     print(f"Wrote {OUT} ({len(table)} managers, {len(weeks)} finished GWs)")
 

@@ -30,13 +30,21 @@
   #maccies .big{font-size:34px;font-weight:700;letter-spacing:-.02em}
   #maccies .sub{color:inherit;opacity:.75}
   #worstname .big{font-size:30px;font-weight:700;letter-spacing:-.02em;font-style:italic}
+  .chip{display:inline-block;background:#64748b;color:#fff;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:600;white-space:nowrap}
+  .chip-wildcard{background:#7c3aed}.chip-freehit{background:#0369a1}.chip-bboost{background:#15803d}.chip-3xc{background:#f5b800;color:#3a2a00}
+  #transfers td{vertical-align:top}
   .pill{display:inline-block;background:var(--bad);color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:600}
   .bars div{display:flex;align-items:center;gap:10px;margin:5px 0}
   .bars .n{width:150px;flex:none;overflow:hidden;text-overflow:ellipsis}
   .bars .b{height:16px;background:var(--bad);border-radius:4px;min-width:3px}
   .bars .c{color:var(--mute);font-size:13px}
-  .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:8px}
+  .legend{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--mute);margin-top:8px}
   .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+  .legend button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:999px;padding:3px 9px;cursor:pointer}
+  .legend button[aria-pressed="false"]{opacity:.45;text-decoration:line-through}
+  .legend button.all{font-weight:600;color:var(--ink)}
+  .play{font:inherit;font-size:13px;font-weight:600;color:var(--ink);background:none;border:1px solid var(--line);border-radius:999px;padding:4px 14px;cursor:pointer;margin-bottom:8px}
+  #chart text.gwnow{font-size:28px;font-weight:700;opacity:.5}
   svg text{fill:var(--mute);font-size:10px}
   #err{color:var(--bad)}
   @media (max-width:640px){
@@ -51,7 +59,7 @@
     .hero{gap:6px 12px}
     .bars .n{width:104px;font-size:13px}
     .bars .b{max-width:30%}
-    .legend{font-size:11px;gap:3px 10px}
+    .legend{font-size:11px;gap:5px}
   }
 </style>
 </head>
@@ -66,6 +74,11 @@
   <section id="latest"></section>
 
   <section id="worstname"></section>
+
+  <section>
+    <h2 id="transfers-title">Latest transfers</h2>
+    <div class="scroll"><table id="transfers"></table></div>
+  </section>
 
   <section>
     <h2>Standings (net of transfer hits)</h2>
@@ -84,7 +97,8 @@
   </section>
 
   <section>
-    <h2>Cumulative points by gameweek</h2>
+    <h2>Points above bottom of the league</h2>
+    <button type="button" id="play" class="play">▶ Play season</button>
     <div class="scroll"><svg id="chart" width="940" height="320"></svg></div>
     <div class="legend" id="legend"></div>
   </section>
@@ -133,6 +147,19 @@ function render(d) {
       <div class="sub">Week's best: ${esc(last.winners.map(name).join(' & '))} (${last.winner_net})</div></div>`;
   }
 
+  // Transfers for the latest gameweek (current one, even if still being played)
+  const gw = d.current_gw;
+  const chips = { wildcard: ['🃏', 'Wildcard'], freehit: ['⚡', 'Free hit'], bboost: ['🚀', 'Bench boost'], '3xc': ['👑', 'Triple captain'] };
+  $('transfers-title').textContent = `GW${gw} transfers`;
+  $('transfers').innerHTML = `<tr><th class="l">#</th><th class="l">Manager</th><th class="l">Out → In</th><th>Hit</th></tr>` +
+    [...d.managers].sort((a, b) => b.net_total - a.net_total).map((m, i) => {
+      const used = m.chips[gw], [icon, label] = chips[used] || ['🎲', used];
+      const chip = used ? ` <span class="chip chip-${esc(used)}">${icon} ${esc(label)}</span>` : '';
+      const moves = (m.transfers || []).map(t => `<div><span class="down">${esc(t.out)}</span> → <span class="up">${esc(t.in)}</span></div>`).join('')
+        || '<span class="team">No transfers</span>';
+      return `<tr><td class="l">${i + 1}</td><td class="l wrap">${esc(m.manager)}${chip}</td><td class="l wrap">${moves}</td><td>${m.current_hit ? '−' + m.current_hit : ''}</td></tr>`;
+    }).join('');
+
   // Standings by net total
   const rows = [...d.managers].sort((a, b) => b.net_total - a.net_total);
   const officialPos = Object.fromEntries(d.standings_order.map((id, i) => [id, i + 1]));
@@ -167,7 +194,42 @@ function render(d) {
   addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; drawChart(d, by); } });
 }
 
+// Draw the lines across the chart, gameweek by gameweek
+function play(lines, gws) {
+  const paths = $('chart').querySelectorAll('.line'), dots = $('chart').querySelectorAll('.dot');
+  const label = $('chart').querySelector('.gwnow'), end = gws.length - 1;
+  let start;
+  $('play').textContent = '■ Stop';
+  const frame = now => {
+    start ??= now;
+    const t = Math.min(end, (now - start) / 1000 / SECONDS_PER_GW); // position in gameweeks
+    lines.forEach((l, n) => {
+      const shown = l.pts.filter(p => p.k <= t);
+      const next = l.pts[shown.length], last = shown[shown.length - 1];
+      if (last && next) { // part-way between two gameweeks
+        const f = (t - last.k) / (next.k - last.k);
+        shown.push({ x: last.x + (next.x - last.x) * f, y: last.y + (next.y - last.y) * f });
+      }
+      paths[n].setAttribute('points', shown.map(p => `${p.x},${p.y}`).join(' '));
+      const tip = shown[shown.length - 1];
+      dots[n].setAttribute('visibility', tip ? 'visible' : 'hidden');
+      if (tip) { dots[n].setAttribute('cx', tip.x); dots[n].setAttribute('cy', tip.y); }
+    });
+    label.textContent = `GW${gws[Math.floor(t)]}`;
+    if (t < end) playing = requestAnimationFrame(frame);
+    else { playing = 0; $('play').textContent = '▶ Replay'; }
+  };
+  playing = requestAnimationFrame(frame);
+}
+
+const hidden = new Set(); // manager ids switched off in the chart legend
+let playing = 0; // animation frame id while the chart is playing
+const SECONDS_PER_GW = 0.7;
+
 function drawChart(d, by) {
+  cancelAnimationFrame(playing);
+  playing = 0;
+  $('play').textContent = '▶ Play season';
   const box = $('chart').parentElement.clientWidth || 940;
   const W = Math.max(280, box), H = W < 500 ? 260 : 320, L = 40, R = 10, T = 12, B = 26;
   $('chart').setAttribute('width', W); $('chart').setAttribute('height', H); $('chart').setAttribute('viewBox', `0 0 ${W} ${H}`);
@@ -179,21 +241,50 @@ function drawChart(d, by) {
     gws.forEach(g => { if (m.gws[g]) { t += m.gws[g].net; out[g] = t; } });
     return out;
   });
-  const vals = cum.flatMap(o => Object.values(o));
-  const step = 100;
-  const lo = Math.floor(Math.min(...vals) / step) * step, hi = Math.ceil(Math.max(...vals) / step) * step;
+  // gap to whoever was bottom after each gameweek (bottom = 0)
+  gws.forEach(g => {
+    const min = Math.min(...cum.filter(o => o[g] !== undefined).map(o => o[g]));
+    cum.forEach(o => { if (o[g] !== undefined) o[g] -= min; });
+  });
+  // scale to the managers currently shown; the baseline is still the whole league
+  const vals = cum.filter((o, i) => !hidden.has(d.managers[i].id)).flatMap(o => Object.values(o));
+  const step = 50;
+  const lo = 0, hi = Math.max(step, Math.ceil(Math.max(0, ...vals) / step) * step);
   const x = gw => L + (gws.length === 1 ? 0 : (gw - gws[0]) / (gws[gws.length - 1] - gws[0]) * (W - L - R));
   const y = v => T + (hi - v) / (hi - lo) * (H - T - B);
   const pal = ['#6366f1','#f59e0b','#10b981','#ef4444','#06b6d4','#a855f7','#84cc16','#ec4899','#14b8a6','#f97316','#3b82f6','#eab308','#8b5cf6','#22c55e','#f43f5e','#0ea5e9','#d946ef','#64748b'];
   let s = '';
   for (let v = lo; v <= hi; v += step) s += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".1"/><text x="${L - 6}" y="${y(v) + 3}" text-anchor="end">${v}</text>`;
   gws.forEach(g => s += `<text x="${x(g)}" y="${H - 8}" text-anchor="middle">${g}</text>`);
+  const lines = []; // one entry per visible manager, in SVG coordinates
   d.managers.forEach((m, i) => {
-    const pts = gws.filter(g => cum[i][g] !== undefined).map(g => `${x(g)},${y(cum[i][g])}`).join(' ');
-    s += `<polyline points="${pts}" fill="none" stroke="${pal[i % pal.length]}" stroke-width="1.6" opacity=".85"><title>${esc(m.manager)}: ${vals.length ? cum[i][gws[gws.length - 1]] : ''}</title></polyline>`;
+    if (hidden.has(m.id)) return;
+    const pts = gws.map((g, k) => cum[i][g] === undefined ? null : { k, x: x(g), y: y(cum[i][g]) }).filter(Boolean);
+    const color = pal[i % pal.length];
+    lines.push({ pts, color });
+    s += `<polyline class="line" points="${pts.map(p => `${p.x},${p.y}`).join(' ')}" fill="none" stroke="${color}" stroke-width="1.6" opacity=".85"><title>${esc(m.manager)}: +${cum[i][gws[gws.length - 1]]}</title></polyline>`;
   });
+  lines.forEach(l => s += `<circle class="dot" r="3.5" fill="${l.color}" visibility="hidden"/>`);
+  s += `<text class="gwnow" x="${L + 10}" y="${T + 30}"></text>`;
   $('chart').innerHTML = s;
-  $('legend').innerHTML = d.managers.map((m, i) => `<span><i style="background:${pal[i % pal.length]}"></i>${esc(m.manager)}</span>`).join('');
+  $('play').onclick = () => {
+    if (playing) return drawChart(d, by); // stop: jump back to the full chart
+    play(lines, gws);
+  };
+  const latest = gws[gws.length - 1];
+  $('legend').innerHTML = d.managers.map((m, i) => ({ m, i, gap: cum[i][latest] })).sort((a, b) => b.gap - a.gap)
+    .map(({ m, i, gap }) => `<button type="button" data-id="${m.id}" aria-pressed="${!hidden.has(m.id)}"><i style="background:${pal[i % pal.length]}"></i>${esc(m.manager)} +${gap}</button>`).join('')
+    + '<button type="button" class="all" data-all="show">Show all</button><button type="button" class="all" data-all="hide">Hide all</button>';
+  $('legend').onclick = e => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    const { id, all } = btn.dataset;
+    if (all) { hidden.clear(); if (all === 'hide') d.managers.forEach(m => hidden.add(m.id)); }
+    else if (!hidden.delete(+id)) hidden.add(+id);
+    drawChart(d, by);
+    // the legend is rebuilt, so put keyboard focus back on the same button
+    $('legend').querySelector(all ? `[data-all="${all}"]` : `[data-id="${id}"]`).focus({ preventScroll: true });
+  };
 }
 </script>
 </body>

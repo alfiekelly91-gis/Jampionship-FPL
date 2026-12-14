@@ -2,7 +2,8 @@ name: Update data and deploy
 
 on:
   schedule:
-    - cron: "0 7 * * *" # daily 07:00 UTC; the script only changes data once FPL marks a GW finished
+    - cron: "0 7 * * *" # daily 07:00 UTC, picks up finished gameweeks
+    - cron: "45 * * * *" # hourly check; only updates if a gameweek deadline has just passed
   workflow_dispatch: # manual "Run workflow" button
   push:
     branches: [main]
@@ -19,14 +20,27 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
     steps:
       - uses: actions/checkout@v4
+      - name: Should this run update?
+        id: gate
+        run: |
+          if [ "${{ github.event.schedule }}" = "45 * * * *" ]; then
+            python3 scripts/deadline_due.py >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
       - name: Fetch FPL data
+        if: steps.gate.outputs.run == 'true'
         run: python scripts/fetch_data.py
       - name: Commit data if changed
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "league-bot"
           git config user.email "league-bot@users.noreply.github.com"
@@ -34,16 +48,19 @@ jobs:
           git diff --staged --quiet || git commit -m "Update league data"
           git push
       - name: Assemble site
+        if: steps.gate.outputs.run == 'true'
         run: |
           mkdir _site
           cp index.html _site/
           cp -r data _site/data
       - uses: actions/upload-pages-artifact@v3
+        if: steps.gate.outputs.run == 'true'
         with:
           path: _site
 
   deploy:
     needs: build
+    if: needs.build.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
