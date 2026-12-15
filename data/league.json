@@ -1,8 +1,8 @@
 {
  "league": "Jampionship",
- "updated": "2026-12-15T11:44:30+00:00",
+ "updated": "2026-12-15T17:50:23+00:00",
  "current_gw": 15,
- "last_finished_gw": 14,
+ "last_finished_gw": 15,
  "standings_order": [
   759016,
   2746130,
@@ -116,11 +116,17 @@
      "hit": 0,
      "net": 51,
      "bench": 10
+    },
+    "15": {
+     "gross": 74,
+     "hit": 0,
+     "net": 74,
+     "bench": 13
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 912,
+   "net_total": 986,
    "hits_total": 0,
    "losses": 0
   },
@@ -216,11 +222,17 @@
      "hit": 0,
      "net": 52,
      "bench": 11
+    },
+    "15": {
+     "gross": 66,
+     "hit": 0,
+     "net": 66,
+     "bench": 10
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 885,
+   "net_total": 951,
    "hits_total": 0,
    "losses": 0
   },
@@ -317,6 +329,12 @@
      "hit": 0,
      "net": 57,
      "bench": 5
+    },
+    "15": {
+     "gross": 46,
+     "hit": 0,
+     "net": 46,
+     "bench": 20
     }
    },
    "transfers": [
@@ -330,7 +348,7 @@
     }
    ],
    "current_hit": 0,
-   "net_total": 886,
+   "net_total": 932,
    "hits_total": 0,
    "losses": 0
   },
@@ -425,11 +443,17 @@
      "hit": 0,
      "net": 47,
      "bench": 10
+    },
+    "15": {
+     "gross": 78,
+     "hit": 0,
+     "net": 78,
+     "bench": 1
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 833,
+   "net_total": 911,
    "hits_total": 0,
    "losses": 1
   },
@@ -525,11 +549,17 @@
      "hit": 0,
      "net": 43,
      "bench": 13
+    },
+    "15": {
+     "gross": 71,
+     "hit": 0,
+     "net": 71,
+     "bench": 14
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 832,
+   "net_total": 903,
    "hits_total": 0,
    "losses": 1
   },
@@ -625,11 +655,17 @@
      "hit": 0,
      "net": 34,
      "bench": 22
+    },
+    "15": {
+     "gross": 88,
+     "hit": 0,
+     "net": 88,
+     "bench": 14
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 814,
+   "net_total": 902,
    "hits_total": 0,
    "losses": 0
   },
@@ -726,11 +762,17 @@
      "hit": 0,
      "net": 43,
      "bench": 23
+    },
+    "15": {
+     "gross": 65,
+     "hit": 0,
+     "net": 65,
+     "bench": 12
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 817,
+   "net_total": 882,
    "hits_total": 4,
    "losses": 0
   },
@@ -825,11 +867,17 @@
      "hit": 0,
      "net": 54,
      "bench": 15
+    },
+    "15": {
+     "gross": 49,
+     "hit": 0,
+     "net": 49,
+     "bench": 10
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 833,
+   "net_total": 882,
    "hits_total": 4,
    "losses": 0
   },
@@ -924,11 +972,17 @@
      "hit": 0,
      "net": 34,
      "bench": 11
+    },
+    "15": {
+     "gross": 56,
+     "hit": 0,
+     "net": 56,
+     "bench": 9
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 825,
+   "net_total": 881,
    "hits_total": 0,
    "losses": 0
   },
@@ -1024,6 +1078,12 @@
      "hit": 0,
      "net": 33,
      "bench": 15
+    },
+    "15": {
+     "gross": 42,
+     "hit": 0,
+     "net": 42,
+     "bench": 12
     }
    },
    "transfers": [
@@ -1033,9 +1093,9 @@
     }
    ],
    "current_hit": 0,
-   "net_total": 825,
+   "net_total": 867,
    "hits_total": 0,
-   "losses": 0
+   "losses": 1
   },
   {
    "id": 4272162,
@@ -1130,11 +1190,17 @@
      "hit": 0,
      "net": 57,
      "bench": 8
+    },
+    "15": {
+     "gross": 47,
+     "hit": 0,
+     "net": 47,
+     "bench": 0
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 814,
+   "net_total": 861,
    "hits_total": 0,
    "losses": 0
   },
@@ -1230,6 +1296,12 @@
      "hit": 0,
      "net": 54,
      "bench": 11
+    },
+    "15": {
+     "gross": 43,
+     "hit": 0,
+     "net": 43,
+     "bench": 0
     }
    },
    "transfers": [
@@ -1271,7 +1343,7 @@
     }
    ],
    "current_hit": 0,
-   "net_total": 790,
+   "net_total": 833,
    "hits_total": 4,
    "losses": 1
   },
@@ -1368,6 +1440,12 @@
      "hit": 0,
      "net": 44,
      "bench": 17
+    },
+    "15": {
+     "gross": 44,
+     "hit": 0,
+     "net": 44,
+     "bench": 11
     }
    },
    "transfers": [
@@ -1401,7 +1479,7 @@
     }
    ],
    "current_hit": 0,
-   "net_total": 788,
+   "net_total": 832,
    "hits_total": 12,
    "losses": 0
   },
@@ -1497,6 +1575,12 @@
      "hit": 0,
      "net": 45,
      "bench": 10
+    },
+    "15": {
+     "gross": 69,
+     "hit": 0,
+     "net": 69,
+     "bench": 0
     }
    },
    "transfers": [
@@ -1510,7 +1594,7 @@
     }
    ],
    "current_hit": 0,
-   "net_total": 760,
+   "net_total": 829,
    "hits_total": 0,
    "losses": 1
   },
@@ -1607,11 +1691,17 @@
      "hit": 0,
      "net": 40,
      "bench": 16
+    },
+    "15": {
+     "gross": 77,
+     "hit": 0,
+     "net": 77,
+     "bench": 19
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 737,
+   "net_total": 814,
    "hits_total": 0,
    "losses": 3
   },
@@ -1708,6 +1798,12 @@
      "hit": 0,
      "net": 54,
      "bench": 10
+    },
+    "15": {
+     "gross": 59,
+     "hit": 0,
+     "net": 59,
+     "bench": 0
     }
    },
    "transfers": [
@@ -1717,7 +1813,7 @@
     }
    ],
    "current_hit": 0,
-   "net_total": 751,
+   "net_total": 810,
    "hits_total": 0,
    "losses": 2
   },
@@ -1814,11 +1910,17 @@
      "hit": 0,
      "net": 32,
      "bench": 8
+    },
+    "15": {
+     "gross": 70,
+     "hit": 0,
+     "net": 70,
+     "bench": 2
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 695,
+   "net_total": 765,
    "hits_total": 44,
    "losses": 2
   },
@@ -1911,6 +2013,12 @@
      "hit": 0,
      "net": 32,
      "bench": 21
+    },
+    "15": {
+     "gross": 49,
+     "hit": 0,
+     "net": 49,
+     "bench": 7
     }
    },
    "transfers": [
@@ -1920,7 +2028,7 @@
     }
    ],
    "current_hit": 0,
-   "net_total": 702,
+   "net_total": 751,
    "hits_total": 40,
    "losses": 4
   }
@@ -2082,6 +2190,17 @@
     4272162
    ],
    "winner_net": 57
+  },
+  {
+   "gw": 15,
+   "losers": [
+    1233149
+   ],
+   "loser_net": 42,
+   "winners": [
+    7005731
+   ],
+   "winner_net": 88
   }
  ]
 }
