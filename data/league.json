@@ -1,6 +1,6 @@
 {
  "league": "Jampionship",
- "updated": "2026-12-14T18:10:16+00:00",
+ "updated": "2026-12-15T11:44:30+00:00",
  "current_gw": 15,
  "last_finished_gw": 14,
  "standings_order": [
@@ -10,11 +10,11 @@
   5190475,
   1331849,
   7005731,
-  6377535,
-  8703592,
   7902918,
-  4272162,
+  8703592,
+  6377535,
   1233149,
+  4272162,
   1889899,
   3996800,
   7659022,
@@ -634,102 +634,104 @@
    "losses": 0
   },
   {
-   "id": 6377535,
-   "manager": "Ross Montgomery",
-   "team": "Granchio FC",
+   "id": 7902918,
+   "manager": "Adam Stokes",
+   "team": "Adletico",
    "chips": {
-    "11": "bboost"
+    "5": "bboost",
+    "6": "freehit",
+    "7": "wildcard"
    },
    "gws": {
     "1": {
-     "gross": 48,
+     "gross": 55,
      "hit": 0,
-     "net": 48,
-     "bench": 11
-    },
-    "2": {
-     "gross": 113,
-     "hit": 0,
-     "net": 113,
-     "bench": 4
-    },
-    "3": {
-     "gross": 43,
-     "hit": 0,
-     "net": 43,
-     "bench": 3
-    },
-    "4": {
-     "gross": 83,
-     "hit": 0,
-     "net": 83,
+     "net": 55,
      "bench": 2
     },
-    "5": {
-     "gross": 39,
+    "2": {
+     "gross": 110,
      "hit": 0,
-     "net": 39,
-     "bench": 4
+     "net": 110,
+     "bench": 7
     },
-    "6": {
-     "gross": 68,
-     "hit": 0,
-     "net": 68,
-     "bench": 4
-    },
-    "7": {
-     "gross": 56,
-     "hit": 0,
-     "net": 56,
-     "bench": 6
-    },
-    "8": {
-     "gross": 53,
-     "hit": 0,
-     "net": 53,
-     "bench": 1
-    },
-    "9": {
+    "3": {
      "gross": 48,
      "hit": 0,
      "net": 48,
      "bench": 13
     },
-    "10": {
-     "gross": 88,
+    "4": {
+     "gross": 69,
      "hit": 0,
-     "net": 88,
+     "net": 69,
      "bench": 14
     },
-    "11": {
-     "gross": 44,
-     "hit": 0,
-     "net": 44,
+    "5": {
+     "gross": 47,
+     "hit": 4,
+     "net": 43,
      "bench": 0
     },
-    "12": {
-     "gross": 55,
+    "6": {
+     "gross": 62,
      "hit": 0,
-     "net": 55,
+     "net": 62,
      "bench": 10
     },
-    "13": {
-     "gross": 53,
+    "7": {
+     "gross": 65,
      "hit": 0,
-     "net": 53,
-     "bench": 4
+     "net": 65,
+     "bench": 13
+    },
+    "8": {
+     "gross": 59,
+     "hit": 0,
+     "net": 59,
+     "bench": 11
+    },
+    "9": {
+     "gross": 71,
+     "hit": 0,
+     "net": 71,
+     "bench": 16
+    },
+    "10": {
+     "gross": 61,
+     "hit": 0,
+     "net": 61,
+     "bench": 17
+    },
+    "11": {
+     "gross": 39,
+     "hit": 0,
+     "net": 39,
+     "bench": 18
+    },
+    "12": {
+     "gross": 45,
+     "hit": 0,
+     "net": 45,
+     "bench": 13
+    },
+    "13": {
+     "gross": 47,
+     "hit": 0,
+     "net": 47,
+     "bench": 5
     },
     "14": {
-     "gross": 34,
+     "gross": 43,
      "hit": 0,
-     "net": 34,
-     "bench": 11
+     "net": 43,
+     "bench": 23
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 825,
-   "hits_total": 0,
+   "net_total": 817,
+   "hits_total": 4,
    "losses": 0
   },
   {
@@ -832,113 +834,10 @@
    "losses": 0
   },
   {
-   "id": 7902918,
-   "manager": "Adam Stokes",
-   "team": "Adletico",
+   "id": 6377535,
+   "manager": "Ross Montgomery",
+   "team": "Granchio FC",
    "chips": {
-    "5": "bboost",
-    "6": "freehit",
-    "7": "wildcard"
-   },
-   "gws": {
-    "1": {
-     "gross": 55,
-     "hit": 0,
-     "net": 55,
-     "bench": 2
-    },
-    "2": {
-     "gross": 110,
-     "hit": 0,
-     "net": 110,
-     "bench": 7
-    },
-    "3": {
-     "gross": 48,
-     "hit": 0,
-     "net": 48,
-     "bench": 13
-    },
-    "4": {
-     "gross": 69,
-     "hit": 0,
-     "net": 69,
-     "bench": 14
-    },
-    "5": {
-     "gross": 47,
-     "hit": 4,
-     "net": 43,
-     "bench": 0
-    },
-    "6": {
-     "gross": 62,
-     "hit": 0,
-     "net": 62,
-     "bench": 10
-    },
-    "7": {
-     "gross": 65,
-     "hit": 0,
-     "net": 65,
-     "bench": 13
-    },
-    "8": {
-     "gross": 59,
-     "hit": 0,
-     "net": 59,
-     "bench": 11
-    },
-    "9": {
-     "gross": 71,
-     "hit": 0,
-     "net": 71,
-     "bench": 16
-    },
-    "10": {
-     "gross": 61,
-     "hit": 0,
-     "net": 61,
-     "bench": 17
-    },
-    "11": {
-     "gross": 39,
-     "hit": 0,
-     "net": 39,
-     "bench": 18
-    },
-    "12": {
-     "gross": 45,
-     "hit": 0,
-     "net": 45,
-     "bench": 13
-    },
-    "13": {
-     "gross": 47,
-     "hit": 0,
-     "net": 47,
-     "bench": 5
-    },
-    "14": {
-     "gross": 43,
-     "hit": 0,
-     "net": 43,
-     "bench": 23
-    }
-   },
-   "transfers": [],
-   "current_hit": 0,
-   "net_total": 817,
-   "hits_total": 4,
-   "losses": 0
-  },
-  {
-   "id": 4272162,
-   "manager": "David Stanley-Smith",
-   "team": "Virgilante",
-   "chips": {
-    "3": "3xc",
-    "9": "wildcard",
     "11": "bboost"
    },
    "gws": {
@@ -946,90 +845,90 @@
      "gross": 48,
      "hit": 0,
      "net": 48,
-     "bench": 4
+     "bench": 11
     },
     "2": {
-     "gross": 101,
+     "gross": 113,
      "hit": 0,
-     "net": 101,
+     "net": 113,
      "bench": 4
     },
     "3": {
-     "gross": 57,
+     "gross": 43,
      "hit": 0,
-     "net": 57,
-     "bench": 14
+     "net": 43,
+     "bench": 3
     },
     "4": {
-     "gross": 88,
+     "gross": 83,
      "hit": 0,
-     "net": 88,
-     "bench": 15
+     "net": 83,
+     "bench": 2
     },
     "5": {
-     "gross": 36,
+     "gross": 39,
      "hit": 0,
-     "net": 36,
-     "bench": 24
+     "net": 39,
+     "bench": 4
     },
     "6": {
+     "gross": 68,
+     "hit": 0,
+     "net": 68,
+     "bench": 4
+    },
+    "7": {
      "gross": 56,
      "hit": 0,
      "net": 56,
-     "bench": 5
-    },
-    "7": {
-     "gross": 65,
-     "hit": 0,
-     "net": 65,
-     "bench": 7
+     "bench": 6
     },
     "8": {
-     "gross": 48,
-     "hit": 0,
-     "net": 48,
-     "bench": 9
-    },
-    "9": {
      "gross": 53,
      "hit": 0,
      "net": 53,
-     "bench": 21
+     "bench": 1
+    },
+    "9": {
+     "gross": 48,
+     "hit": 0,
+     "net": 48,
+     "bench": 13
     },
     "10": {
-     "gross": 56,
+     "gross": 88,
      "hit": 0,
-     "net": 56,
-     "bench": 10
+     "net": 88,
+     "bench": 14
     },
     "11": {
-     "gross": 57,
+     "gross": 44,
      "hit": 0,
-     "net": 57,
+     "net": 44,
      "bench": 0
     },
     "12": {
-     "gross": 54,
+     "gross": 55,
      "hit": 0,
-     "net": 54,
-     "bench": 5
+     "net": 55,
+     "bench": 10
     },
     "13": {
-     "gross": 38,
+     "gross": 53,
      "hit": 0,
-     "net": 38,
+     "net": 53,
      "bench": 4
     },
     "14": {
-     "gross": 57,
+     "gross": 34,
      "hit": 0,
-     "net": 57,
-     "bench": 8
+     "net": 34,
+     "bench": 11
     }
    },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 814,
+   "net_total": 825,
    "hits_total": 0,
    "losses": 0
   },
@@ -1135,6 +1034,107 @@
    ],
    "current_hit": 0,
    "net_total": 825,
+   "hits_total": 0,
+   "losses": 0
+  },
+  {
+   "id": 4272162,
+   "manager": "David Stanley-Smith",
+   "team": "Virgilante",
+   "chips": {
+    "3": "3xc",
+    "9": "wildcard",
+    "11": "bboost"
+   },
+   "gws": {
+    "1": {
+     "gross": 48,
+     "hit": 0,
+     "net": 48,
+     "bench": 4
+    },
+    "2": {
+     "gross": 101,
+     "hit": 0,
+     "net": 101,
+     "bench": 4
+    },
+    "3": {
+     "gross": 57,
+     "hit": 0,
+     "net": 57,
+     "bench": 14
+    },
+    "4": {
+     "gross": 88,
+     "hit": 0,
+     "net": 88,
+     "bench": 15
+    },
+    "5": {
+     "gross": 36,
+     "hit": 0,
+     "net": 36,
+     "bench": 24
+    },
+    "6": {
+     "gross": 56,
+     "hit": 0,
+     "net": 56,
+     "bench": 5
+    },
+    "7": {
+     "gross": 65,
+     "hit": 0,
+     "net": 65,
+     "bench": 7
+    },
+    "8": {
+     "gross": 48,
+     "hit": 0,
+     "net": 48,
+     "bench": 9
+    },
+    "9": {
+     "gross": 53,
+     "hit": 0,
+     "net": 53,
+     "bench": 21
+    },
+    "10": {
+     "gross": 56,
+     "hit": 0,
+     "net": 56,
+     "bench": 10
+    },
+    "11": {
+     "gross": 57,
+     "hit": 0,
+     "net": 57,
+     "bench": 0
+    },
+    "12": {
+     "gross": 54,
+     "hit": 0,
+     "net": 54,
+     "bench": 5
+    },
+    "13": {
+     "gross": 38,
+     "hit": 0,
+     "net": 38,
+     "bench": 4
+    },
+    "14": {
+     "gross": 57,
+     "hit": 0,
+     "net": 57,
+     "bench": 8
+    }
+   },
+   "transfers": [],
+   "current_hit": 0,
+   "net_total": 814,
    "hits_total": 0,
    "losses": 0
   },
