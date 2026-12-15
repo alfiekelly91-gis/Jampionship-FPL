@@ -2,8 +2,8 @@ name: Update data and deploy
 
 on:
   schedule:
-    - cron: "0 7 * * *" # daily 07:00 UTC, picks up finished gameweeks
-    - cron: "45 * * * *" # hourly check; only updates if a gameweek deadline has just passed
+    - cron: "17 7 * * *" # daily safety net (off the top of the hour, when GitHub drops fewer runs)
+    - cron: "45 * * * *" # hourly check; only updates after a deadline or a newly finished gameweek
   workflow_dispatch: # manual "Run workflow" button
   push:
     branches: [main]
@@ -28,7 +28,7 @@ jobs:
         id: gate
         run: |
           if [ "${{ github.event.schedule }}" = "45 * * * *" ]; then
-            python3 scripts/deadline_due.py >> "$GITHUB_OUTPUT"
+            python3 scripts/update_due.py >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi

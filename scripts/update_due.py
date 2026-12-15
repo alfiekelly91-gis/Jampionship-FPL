@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Print run=true if an FPL deadline passed recently (used by the hourly schedule).
+"""Print run=true if the data needs refreshing (used by the hourly schedule).
 
-Deadlines are read live from FPL, so rescheduled gameweeks are picked up.
+Two reasons to refresh, both read live from FPL:
+  1. a gameweek deadline passed recently (new transfers and chips), or
+  2. FPL has finished a gameweek that data/league.json doesn't include yet.
 """
+import json
 import sys
+from pathlib import Path
 from datetime import datetime, timedelta, timezone
 
 from fetch_data import get
@@ -14,7 +18,21 @@ AFTER = timedelta(minutes=30)
 UNTIL = timedelta(hours=3, minutes=30)
 
 
+DATA = Path(__file__).resolve().parent.parent / "data" / "league.json"
+
+
+def new_gameweek_finished(events):
+    finished = [e["id"] for e in events if e["finished"]]
+    try:
+        have = json.loads(DATA.read_text(encoding="utf-8")).get("last_finished_gw") or 0
+    except (OSError, ValueError):
+        return True  # no usable data yet, so refresh
+    return bool(finished) and max(finished) > have
+
+
 def due(events, now):
+    if new_gameweek_finished(events):
+        return True
     for e in events:
         deadline = datetime.fromisoformat(e["deadline_time"].replace("Z", "+00:00"))
         if AFTER <= now - deadline <= UNTIL:
