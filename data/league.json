@@ -1,7 +1,7 @@
 {
  "league": "Jampionship",
- "updated": "2026-12-15T17:50:23+00:00",
- "current_gw": 15,
+ "updated": "2026-12-19T12:10:30+00:00",
+ "current_gw": 16,
  "last_finished_gw": 15,
  "standings_order": [
   759016,
@@ -124,7 +124,12 @@
      "bench": 13
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Virgil",
+     "in": "Hill"
+    }
+   ],
    "current_hit": 0,
    "net_total": 986,
    "hits_total": 0,
@@ -230,7 +235,16 @@
      "bench": 10
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Konsa",
+     "in": "Gabriel"
+    },
+    {
+     "out": "Barnes",
+     "in": "\u00d8degaard"
+    }
+   ],
    "current_hit": 0,
    "net_total": 951,
    "hits_total": 0,
@@ -339,12 +353,8 @@
    },
    "transfers": [
     {
-     "out": "Rogers",
-     "in": "Szoboszlai"
-    },
-    {
-     "out": "Palmer",
-     "in": "Wirtz"
+     "out": "Konsa",
+     "in": "Calafiori"
     }
    ],
    "current_hit": 0,
@@ -463,7 +473,8 @@
    "team": "Chicken Alfredo",
    "chips": {
     "7": "wildcard",
-    "10": "bboost"
+    "10": "bboost",
+    "16": "3xc"
    },
    "gws": {
     "1": {
@@ -557,7 +568,20 @@
      "bench": 14
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Konsa",
+     "in": "Hume"
+    },
+    {
+     "out": "Manzambi",
+     "in": "\u00d8degaard"
+    },
+    {
+     "out": "Barnes",
+     "in": "Rogers"
+    }
+   ],
    "current_hit": 0,
    "net_total": 903,
    "hits_total": 0,
@@ -676,7 +700,8 @@
    "chips": {
     "5": "bboost",
     "6": "freehit",
-    "7": "wildcard"
+    "7": "wildcard",
+    "16": "3xc"
    },
    "gws": {
     "1": {
@@ -770,7 +795,16 @@
      "bench": 12
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Szoboszlai",
+     "in": "\u00d8degaard"
+    },
+    {
+     "out": "Konsa",
+     "in": "Vuskovic"
+    }
+   ],
    "current_hit": 0,
    "net_total": 882,
    "hits_total": 4,
@@ -875,7 +909,12 @@
      "bench": 10
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Hall",
+     "in": "Silva"
+    }
+   ],
    "current_hit": 0,
    "net_total": 882,
    "hits_total": 4,
@@ -886,7 +925,8 @@
    "manager": "Ross Montgomery",
    "team": "Granchio FC",
    "chips": {
-    "11": "bboost"
+    "11": "bboost",
+    "16": "3xc"
    },
    "gws": {
     "1": {
@@ -980,7 +1020,16 @@
      "bench": 9
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Kinsky",
+     "in": "Verbruggen"
+    },
+    {
+     "out": "Belloumi",
+     "in": "Rogers"
+    }
+   ],
    "current_hit": 0,
    "net_total": 881,
    "hits_total": 0,
@@ -1088,8 +1137,8 @@
    },
    "transfers": [
     {
-     "out": "N.Jackson",
-     "in": "Calvert-Lewin"
+     "out": "Szoboszlai",
+     "in": "Gro\u00df"
     }
    ],
    "current_hit": 0,
@@ -1198,7 +1247,20 @@
      "bench": 0
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Konsa",
+     "in": "Vuskovic"
+    },
+    {
+     "out": "Virgil",
+     "in": "Hill"
+    },
+    {
+     "out": "Gabriel",
+     "in": "Muharemovi\u0107"
+    }
+   ],
    "current_hit": 0,
    "net_total": 861,
    "hits_total": 0,
@@ -1304,44 +1366,7 @@
      "bench": 0
     }
    },
-   "transfers": [
-    {
-     "out": "Trafford",
-     "in": "Lammens"
-    },
-    {
-     "out": "Vuskovic",
-     "in": "Diop"
-    },
-    {
-     "out": "N.Jackson",
-     "in": "Kusi-Asare"
-    },
-    {
-     "out": "Isak",
-     "in": "Haaland"
-    },
-    {
-     "out": "Muharemovi\u0107",
-     "in": "Jair Cunha"
-    },
-    {
-     "out": "Gro\u00df",
-     "in": "Gibbs-White"
-    },
-    {
-     "out": "\u00d8degaard",
-     "in": "B.Fernandes"
-    },
-    {
-     "out": "Calvert-Lewin",
-     "in": "Mateta"
-    },
-    {
-     "out": "Tavernier",
-     "in": "Rudoni"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 833,
    "hits_total": 4,
@@ -1448,36 +1473,7 @@
      "bench": 11
     }
    },
-   "transfers": [
-    {
-     "out": "Isak",
-     "in": "Thiago"
-    },
-    {
-     "out": "Cherki",
-     "in": "Tavernier"
-    },
-    {
-     "out": "Gro\u00df",
-     "in": "Gibbs-White"
-    },
-    {
-     "out": "Manzambi",
-     "in": "Lewis-Potter"
-    },
-    {
-     "out": "Rogers",
-     "in": "Wirtz"
-    },
-    {
-     "out": "N.Williams",
-     "in": "Vuskovic"
-    },
-    {
-     "out": "Trafford",
-     "in": "Verbruggen"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 832,
    "hits_total": 12,
@@ -1489,7 +1485,8 @@
    "team": "Hamilton Harriers",
    "chips": {
     "9": "wildcard",
-    "15": "bboost"
+    "15": "bboost",
+    "16": "3xc"
    },
    "gws": {
     "1": {
@@ -1585,12 +1582,12 @@
    },
    "transfers": [
     {
-     "out": "Virgil",
-     "in": "Van Hecke"
+     "out": "McBurnie",
+     "in": "Barry"
     },
     {
-     "out": "Kusi-Asare",
-     "in": "McBurnie"
+     "out": "Rogers",
+     "in": "Wirtz"
     }
    ],
    "current_hit": 0,
@@ -1605,7 +1602,8 @@
    "chips": {
     "3": "3xc",
     "6": "wildcard",
-    "14": "freehit"
+    "14": "freehit",
+    "16": "bboost"
    },
    "gws": {
     "1": {
@@ -1699,7 +1697,12 @@
      "bench": 19
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Justin",
+     "in": "Bogle"
+    }
+   ],
    "current_hit": 0,
    "net_total": 814,
    "hits_total": 0,
@@ -1712,7 +1715,8 @@
    "chips": {
     "3": "wildcard",
     "9": "freehit",
-    "15": "bboost"
+    "15": "bboost",
+    "16": "3xc"
    },
    "gws": {
     "1": {
@@ -1808,8 +1812,8 @@
    },
    "transfers": [
     {
-     "out": "N.Jackson",
-     "in": "Mateta"
+     "out": "Davis",
+     "in": "Muharemovi\u0107"
     }
    ],
    "current_hit": 0,
@@ -1824,7 +1828,8 @@
    "chips": {
     "1": "bboost",
     "2": "wildcard",
-    "7": "freehit"
+    "7": "freehit",
+    "16": "3xc"
    },
    "gws": {
     "1": {
@@ -1918,7 +1923,20 @@
      "bench": 2
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Barnes",
+     "in": "\u00d8degaard"
+    },
+    {
+     "out": "Konsa",
+     "in": "Vuskovic"
+    },
+    {
+     "out": "Van Hecke",
+     "in": "Mendy"
+    }
+   ],
    "current_hit": 0,
    "net_total": 765,
    "hits_total": 44,
@@ -1928,7 +1946,9 @@
    "id": 1734808,
    "manager": "Cliff Lau",
    "team": "fcgonads",
-   "chips": {},
+   "chips": {
+    "16": "wildcard"
+   },
    "gws": {
     "1": {
      "gross": 57,
@@ -2023,8 +2043,36 @@
    },
    "transfers": [
     {
-     "out": "Calafiori",
-     "in": "Gabriel"
+     "out": "Gro\u00df",
+     "in": "Gomez"
+    },
+    {
+     "out": "Van Hecke",
+     "in": "Hill"
+    },
+    {
+     "out": "Isak",
+     "in": "Calvert-Lewin"
+    },
+    {
+     "out": "N.Jackson",
+     "in": "Haaland"
+    },
+    {
+     "out": "Barnes",
+     "in": "Gro\u00df"
+    },
+    {
+     "out": "Doku",
+     "in": "Lewis-Potter"
+    },
+    {
+     "out": "Rice",
+     "in": "\u00d8degaard"
+    },
+    {
+     "out": "Verbruggen",
+     "in": "Tzolakis"
     }
    ],
    "current_hit": 0,
