@@ -1,22 +1,22 @@
 {
  "league": "Jampionship",
- "updated": "2026-12-22T14:59:50+00:00",
- "current_gw": 16,
+ "updated": "2026-12-26T14:11:53+00:00",
+ "current_gw": 17,
  "last_finished_gw": 16,
  "standings_order": [
   759016,
   2746130,
   5794151,
-  8703592,
+  5190475,
   1331849,
   6377535,
-  5190475,
+  8703592,
   7005731,
   7902918,
-  1233149,
   4272162,
-  7659022,
+  1233149,
   4019345,
+  7659022,
   3996800,
   8051156,
   1889899,
@@ -130,12 +130,7 @@
      "bench": 25
     }
    },
-   "transfers": [
-    {
-     "out": "Virgil",
-     "in": "Hill"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1077,
    "hits_total": 0,
@@ -249,12 +244,8 @@
    },
    "transfers": [
     {
-     "out": "Konsa",
-     "in": "Gabriel"
-    },
-    {
-     "out": "Barnes",
-     "in": "\u00d8degaard"
+     "out": "Calafiori",
+     "in": "Jacquet"
     }
    ],
    "current_hit": 0,
@@ -269,7 +260,8 @@
    "chips": {
     "3": "3xc",
     "6": "wildcard",
-    "14": "freehit"
+    "14": "freehit",
+    "17": "bboost"
    },
    "gws": {
     "1": {
@@ -371,8 +363,12 @@
    },
    "transfers": [
     {
-     "out": "Konsa",
-     "in": "Calafiori"
+     "out": "Diop",
+     "in": "Kayode"
+    },
+    {
+     "out": "Walton",
+     "in": "Pickford"
     }
    ],
    "current_hit": 0,
@@ -381,120 +377,124 @@
    "losses": 0
   },
   {
-   "id": 8703592,
-   "manager": "Simon Foskett",
-   "team": "Isak AI again",
+   "id": 5190475,
+   "manager": "Ant Witten",
+   "team": "Egg Fried Declan",
    "chips": {
-    "3": "3xc"
+    "6": "wildcard"
    },
    "gws": {
     "1": {
-     "gross": 39,
-     "hit": 0,
-     "net": 39,
-     "bench": 16
-    },
-    "2": {
-     "gross": 101,
-     "hit": 0,
-     "net": 101,
-     "bench": 18
-    },
-    "3": {
-     "gross": 64,
-     "hit": 0,
-     "net": 64,
-     "bench": 13
-    },
-    "4": {
-     "gross": 86,
-     "hit": 0,
-     "net": 86,
-     "bench": 10
-    },
-    "5": {
-     "gross": 44,
-     "hit": 0,
-     "net": 44,
-     "bench": 17
-    },
-    "6": {
-     "gross": 73,
-     "hit": 0,
-     "net": 73,
-     "bench": 11
-    },
-    "7": {
-     "gross": 74,
-     "hit": 4,
-     "net": 70,
-     "bench": 11
-    },
-    "8": {
-     "gross": 33,
-     "hit": 0,
-     "net": 33,
-     "bench": 13
-    },
-    "9": {
      "gross": 50,
      "hit": 0,
      "net": 50,
-     "bench": 25
+     "bench": 5
+    },
+    "2": {
+     "gross": 86,
+     "hit": 0,
+     "net": 86,
+     "bench": 9
+    },
+    "3": {
+     "gross": 53,
+     "hit": 0,
+     "net": 53,
+     "bench": 10
+    },
+    "4": {
+     "gross": 98,
+     "hit": 0,
+     "net": 98,
+     "bench": 9
+    },
+    "5": {
+     "gross": 75,
+     "hit": 0,
+     "net": 75,
+     "bench": 6
+    },
+    "6": {
+     "gross": 61,
+     "hit": 0,
+     "net": 61,
+     "bench": 9
+    },
+    "7": {
+     "gross": 76,
+     "hit": 0,
+     "net": 76,
+     "bench": 7
+    },
+    "8": {
+     "gross": 60,
+     "hit": 0,
+     "net": 60,
+     "bench": 12
+    },
+    "9": {
+     "gross": 51,
+     "hit": 0,
+     "net": 51,
+     "bench": 8
     },
     "10": {
-     "gross": 56,
+     "gross": 61,
      "hit": 0,
-     "net": 56,
-     "bench": 14
+     "net": 61,
+     "bench": 5
     },
     "11": {
-     "gross": 48,
+     "gross": 25,
      "hit": 0,
-     "net": 48,
-     "bench": 19
+     "net": 25,
+     "bench": 10
     },
     "12": {
-     "gross": 58,
+     "gross": 41,
      "hit": 0,
-     "net": 58,
-     "bench": 28
+     "net": 41,
+     "bench": 19
     },
     "13": {
-     "gross": 57,
-     "hit": 0,
-     "net": 57,
-     "bench": 22
-    },
-    "14": {
-     "gross": 54,
-     "hit": 0,
-     "net": 54,
-     "bench": 15
-    },
-    "15": {
      "gross": 49,
      "hit": 0,
      "net": 49,
+     "bench": 2
+    },
+    "14": {
+     "gross": 47,
+     "hit": 0,
+     "net": 47,
      "bench": 10
     },
-    "16": {
-     "gross": 111,
+    "15": {
+     "gross": 78,
      "hit": 0,
-     "net": 111,
-     "bench": 6
+     "net": 78,
+     "bench": 1
+    },
+    "16": {
+     "gross": 73,
+     "hit": 0,
+     "net": 73,
+     "bench": 9
     }
    },
    "transfers": [
     {
-     "out": "Hall",
-     "in": "Silva"
+     "out": "King",
+     "in": "Dowell"
+    },
+    {
+     "out": "Konsa",
+     "in": "Calafiori"
     }
    ],
    "current_hit": 0,
-   "net_total": 993,
-   "hits_total": 4,
-   "losses": 0
+   "net_total": 984,
+   "hits_total": 0,
+   "losses": 1
   },
   {
    "id": 1331849,
@@ -605,16 +605,8 @@
    },
    "transfers": [
     {
-     "out": "Konsa",
-     "in": "Hume"
-    },
-    {
-     "out": "Manzambi",
-     "in": "\u00d8degaard"
-    },
-    {
-     "out": "Barnes",
-     "in": "Rogers"
+     "out": "Tavernier",
+     "in": "O.Dango"
     }
    ],
    "current_hit": 0,
@@ -728,131 +720,136 @@
      "bench": 10
     }
    },
-   "transfers": [
-    {
-     "out": "Kinsky",
-     "in": "Verbruggen"
-    },
-    {
-     "out": "Belloumi",
-     "in": "Rogers"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 986,
    "hits_total": 0,
    "losses": 0
   },
   {
-   "id": 5190475,
-   "manager": "Ant Witten",
-   "team": "Egg Fried Declan",
+   "id": 8703592,
+   "manager": "Simon Foskett",
+   "team": "Isak AI again",
    "chips": {
-    "6": "wildcard"
+    "3": "3xc",
+    "17": "wildcard"
    },
    "gws": {
     "1": {
-     "gross": 50,
+     "gross": 39,
      "hit": 0,
-     "net": 50,
-     "bench": 5
+     "net": 39,
+     "bench": 16
     },
     "2": {
+     "gross": 101,
+     "hit": 0,
+     "net": 101,
+     "bench": 18
+    },
+    "3": {
+     "gross": 64,
+     "hit": 0,
+     "net": 64,
+     "bench": 13
+    },
+    "4": {
      "gross": 86,
      "hit": 0,
      "net": 86,
-     "bench": 9
-    },
-    "3": {
-     "gross": 53,
-     "hit": 0,
-     "net": 53,
      "bench": 10
-    },
-    "4": {
-     "gross": 98,
-     "hit": 0,
-     "net": 98,
-     "bench": 9
     },
     "5": {
-     "gross": 75,
+     "gross": 44,
      "hit": 0,
-     "net": 75,
-     "bench": 6
+     "net": 44,
+     "bench": 17
     },
     "6": {
-     "gross": 61,
-     "hit": 0,
-     "net": 61,
-     "bench": 9
-    },
-    "7": {
-     "gross": 76,
-     "hit": 0,
-     "net": 76,
-     "bench": 7
-    },
-    "8": {
-     "gross": 60,
-     "hit": 0,
-     "net": 60,
-     "bench": 12
-    },
-    "9": {
-     "gross": 51,
-     "hit": 0,
-     "net": 51,
-     "bench": 8
-    },
-    "10": {
-     "gross": 61,
-     "hit": 0,
-     "net": 61,
-     "bench": 5
-    },
-    "11": {
-     "gross": 25,
-     "hit": 0,
-     "net": 25,
-     "bench": 10
-    },
-    "12": {
-     "gross": 41,
-     "hit": 0,
-     "net": 41,
-     "bench": 19
-    },
-    "13": {
-     "gross": 49,
-     "hit": 0,
-     "net": 49,
-     "bench": 2
-    },
-    "14": {
-     "gross": 47,
-     "hit": 0,
-     "net": 47,
-     "bench": 10
-    },
-    "15": {
-     "gross": 78,
-     "hit": 0,
-     "net": 78,
-     "bench": 1
-    },
-    "16": {
      "gross": 73,
      "hit": 0,
      "net": 73,
-     "bench": 9
+     "bench": 11
+    },
+    "7": {
+     "gross": 74,
+     "hit": 4,
+     "net": 70,
+     "bench": 11
+    },
+    "8": {
+     "gross": 33,
+     "hit": 0,
+     "net": 33,
+     "bench": 13
+    },
+    "9": {
+     "gross": 50,
+     "hit": 0,
+     "net": 50,
+     "bench": 25
+    },
+    "10": {
+     "gross": 56,
+     "hit": 0,
+     "net": 56,
+     "bench": 14
+    },
+    "11": {
+     "gross": 48,
+     "hit": 0,
+     "net": 48,
+     "bench": 19
+    },
+    "12": {
+     "gross": 58,
+     "hit": 0,
+     "net": 58,
+     "bench": 28
+    },
+    "13": {
+     "gross": 57,
+     "hit": 0,
+     "net": 57,
+     "bench": 22
+    },
+    "14": {
+     "gross": 54,
+     "hit": 0,
+     "net": 54,
+     "bench": 15
+    },
+    "15": {
+     "gross": 49,
+     "hit": 0,
+     "net": 49,
+     "bench": 10
+    },
+    "16": {
+     "gross": 111,
+     "hit": 0,
+     "net": 111,
+     "bench": 6
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Calafiori",
+     "in": "Jacquet"
+    },
+    {
+     "out": "Rudoni",
+     "in": "Rogers"
+    },
+    {
+     "out": "Evanilson",
+     "in": "Thiago"
+    }
+   ],
    "current_hit": 0,
-   "net_total": 984,
-   "hits_total": 0,
-   "losses": 1
+   "net_total": 993,
+   "hits_total": 4,
+   "losses": 0
   },
   {
    "id": 7005731,
@@ -860,7 +857,8 @@
    "team": "CrustyPiglet FC",
    "chips": {
     "3": "3xc",
-    "6": "wildcard"
+    "6": "wildcard",
+    "17": "bboost"
    },
    "gws": {
     "1": {
@@ -960,7 +958,16 @@
      "bench": 5
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "N.Jackson",
+     "in": "Jo\u00e3o Pedro"
+    },
+    {
+     "out": "Tavernier",
+     "in": "Manzambi"
+    }
+   ],
    "current_hit": 0,
    "net_total": 970,
    "hits_total": 0,
@@ -1074,136 +1081,10 @@
      "bench": 11
     }
    },
-   "transfers": [
-    {
-     "out": "Szoboszlai",
-     "in": "\u00d8degaard"
-    },
-    {
-     "out": "Konsa",
-     "in": "Vuskovic"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 947,
    "hits_total": 4,
-   "losses": 1
-  },
-  {
-   "id": 1233149,
-   "manager": "John Startin",
-   "team": "Startin XI",
-   "chips": {
-    "9": "wildcard",
-    "11": "bboost"
-   },
-   "gws": {
-    "1": {
-     "gross": 72,
-     "hit": 0,
-     "net": 72,
-     "bench": 3
-    },
-    "2": {
-     "gross": 84,
-     "hit": 0,
-     "net": 84,
-     "bench": 3
-    },
-    "3": {
-     "gross": 62,
-     "hit": 0,
-     "net": 62,
-     "bench": 10
-    },
-    "4": {
-     "gross": 80,
-     "hit": 0,
-     "net": 80,
-     "bench": 9
-    },
-    "5": {
-     "gross": 41,
-     "hit": 0,
-     "net": 41,
-     "bench": 2
-    },
-    "6": {
-     "gross": 70,
-     "hit": 0,
-     "net": 70,
-     "bench": 5
-    },
-    "7": {
-     "gross": 62,
-     "hit": 0,
-     "net": 62,
-     "bench": 3
-    },
-    "8": {
-     "gross": 31,
-     "hit": 0,
-     "net": 31,
-     "bench": 9
-    },
-    "9": {
-     "gross": 73,
-     "hit": 0,
-     "net": 73,
-     "bench": 6
-    },
-    "10": {
-     "gross": 46,
-     "hit": 0,
-     "net": 46,
-     "bench": 8
-    },
-    "11": {
-     "gross": 66,
-     "hit": 0,
-     "net": 66,
-     "bench": 0
-    },
-    "12": {
-     "gross": 51,
-     "hit": 0,
-     "net": 51,
-     "bench": 13
-    },
-    "13": {
-     "gross": 54,
-     "hit": 0,
-     "net": 54,
-     "bench": 9
-    },
-    "14": {
-     "gross": 33,
-     "hit": 0,
-     "net": 33,
-     "bench": 15
-    },
-    "15": {
-     "gross": 42,
-     "hit": 0,
-     "net": 42,
-     "bench": 12
-    },
-    "16": {
-     "gross": 79,
-     "hit": 0,
-     "net": 79,
-     "bench": 25
-    }
-   },
-   "transfers": [
-    {
-     "out": "Szoboszlai",
-     "in": "Gro\u00df"
-    }
-   ],
-   "current_hit": 0,
-   "net_total": 946,
-   "hits_total": 0,
    "losses": 1
   },
   {
@@ -1315,16 +1196,8 @@
    },
    "transfers": [
     {
-     "out": "Konsa",
-     "in": "Vuskovic"
-    },
-    {
-     "out": "Virgil",
-     "in": "Hill"
-    },
-    {
-     "out": "Gabriel",
-     "in": "Muharemovi\u0107"
+     "out": "Evanilson",
+     "in": "Thiago"
     }
    ],
    "current_hit": 0,
@@ -1333,124 +1206,119 @@
    "losses": 0
   },
   {
-   "id": 7659022,
-   "manager": "Jack HamiltonBarber",
-   "team": "Hamilton Harriers",
+   "id": 1233149,
+   "manager": "John Startin",
+   "team": "Startin XI",
    "chips": {
     "9": "wildcard",
-    "15": "bboost",
-    "16": "3xc"
+    "11": "bboost"
    },
    "gws": {
     "1": {
-     "gross": 58,
+     "gross": 72,
      "hit": 0,
-     "net": 58,
+     "net": 72,
      "bench": 3
     },
     "2": {
-     "gross": 79,
+     "gross": 84,
      "hit": 0,
-     "net": 79,
-     "bench": 2
+     "net": 84,
+     "bench": 3
     },
     "3": {
-     "gross": 53,
+     "gross": 62,
      "hit": 0,
-     "net": 53,
-     "bench": 9
+     "net": 62,
+     "bench": 10
     },
     "4": {
-     "gross": 59,
+     "gross": 80,
      "hit": 0,
-     "net": 59,
-     "bench": 8
+     "net": 80,
+     "bench": 9
     },
     "5": {
-     "gross": 74,
+     "gross": 41,
      "hit": 0,
-     "net": 74,
+     "net": 41,
      "bench": 2
     },
     "6": {
-     "gross": 39,
+     "gross": 70,
      "hit": 0,
-     "net": 39,
-     "bench": 3
+     "net": 70,
+     "bench": 5
     },
     "7": {
-     "gross": 49,
+     "gross": 62,
      "hit": 0,
-     "net": 49,
-     "bench": 2
+     "net": 62,
+     "bench": 3
     },
     "8": {
-     "gross": 37,
+     "gross": 31,
      "hit": 0,
-     "net": 37,
+     "net": 31,
      "bench": 9
     },
     "9": {
-     "gross": 59,
+     "gross": 73,
      "hit": 0,
-     "net": 59,
-     "bench": 17
+     "net": 73,
+     "bench": 6
     },
     "10": {
+     "gross": 46,
+     "hit": 0,
+     "net": 46,
+     "bench": 8
+    },
+    "11": {
+     "gross": 66,
+     "hit": 0,
+     "net": 66,
+     "bench": 0
+    },
+    "12": {
+     "gross": 51,
+     "hit": 0,
+     "net": 51,
+     "bench": 13
+    },
+    "13": {
      "gross": 54,
      "hit": 0,
      "net": 54,
-     "bench": 12
-    },
-    "11": {
-     "gross": 49,
-     "hit": 0,
-     "net": 49,
-     "bench": 14
-    },
-    "12": {
-     "gross": 58,
-     "hit": 0,
-     "net": 58,
-     "bench": 5
-    },
-    "13": {
-     "gross": 47,
-     "hit": 0,
-     "net": 47,
-     "bench": 3
+     "bench": 9
     },
     "14": {
-     "gross": 45,
+     "gross": 33,
      "hit": 0,
-     "net": 45,
-     "bench": 10
+     "net": 33,
+     "bench": 15
     },
     "15": {
-     "gross": 69,
+     "gross": 42,
      "hit": 0,
-     "net": 69,
-     "bench": 0
+     "net": 42,
+     "bench": 12
     },
     "16": {
-     "gross": 100,
+     "gross": 79,
      "hit": 0,
-     "net": 100,
-     "bench": 9
+     "net": 79,
+     "bench": 25
     }
    },
    "transfers": [
     {
-     "out": "McBurnie",
-     "in": "Barry"
-    },
-    {
      "out": "Rogers",
-     "in": "Wirtz"
+     "in": "Alysson"
     }
    ],
    "current_hit": 0,
-   "net_total": 929,
+   "net_total": 946,
    "hits_total": 0,
    "losses": 1
   },
@@ -1562,16 +1430,124 @@
      "bench": 12
     }
    },
-   "transfers": [
-    {
-     "out": "Davis",
-     "in": "Muharemovi\u0107"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 929,
    "hits_total": 0,
    "losses": 2
+  },
+  {
+   "id": 7659022,
+   "manager": "Jack HamiltonBarber",
+   "team": "Hamilton Harriers",
+   "chips": {
+    "9": "wildcard",
+    "15": "bboost",
+    "16": "3xc"
+   },
+   "gws": {
+    "1": {
+     "gross": 58,
+     "hit": 0,
+     "net": 58,
+     "bench": 3
+    },
+    "2": {
+     "gross": 79,
+     "hit": 0,
+     "net": 79,
+     "bench": 2
+    },
+    "3": {
+     "gross": 53,
+     "hit": 0,
+     "net": 53,
+     "bench": 9
+    },
+    "4": {
+     "gross": 59,
+     "hit": 0,
+     "net": 59,
+     "bench": 8
+    },
+    "5": {
+     "gross": 74,
+     "hit": 0,
+     "net": 74,
+     "bench": 2
+    },
+    "6": {
+     "gross": 39,
+     "hit": 0,
+     "net": 39,
+     "bench": 3
+    },
+    "7": {
+     "gross": 49,
+     "hit": 0,
+     "net": 49,
+     "bench": 2
+    },
+    "8": {
+     "gross": 37,
+     "hit": 0,
+     "net": 37,
+     "bench": 9
+    },
+    "9": {
+     "gross": 59,
+     "hit": 0,
+     "net": 59,
+     "bench": 17
+    },
+    "10": {
+     "gross": 54,
+     "hit": 0,
+     "net": 54,
+     "bench": 12
+    },
+    "11": {
+     "gross": 49,
+     "hit": 0,
+     "net": 49,
+     "bench": 14
+    },
+    "12": {
+     "gross": 58,
+     "hit": 0,
+     "net": 58,
+     "bench": 5
+    },
+    "13": {
+     "gross": 47,
+     "hit": 0,
+     "net": 47,
+     "bench": 3
+    },
+    "14": {
+     "gross": 45,
+     "hit": 0,
+     "net": 45,
+     "bench": 10
+    },
+    "15": {
+     "gross": 69,
+     "hit": 0,
+     "net": 69,
+     "bench": 0
+    },
+    "16": {
+     "gross": 100,
+     "hit": 0,
+     "net": 100,
+     "bench": 9
+    }
+   },
+   "transfers": [],
+   "current_hit": 0,
+   "net_total": 929,
+   "hits_total": 0,
+   "losses": 1
   },
   {
    "id": 3996800,
@@ -1680,7 +1656,16 @@
      "bench": 8
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Tavernier",
+     "in": "O.Dango"
+    },
+    {
+     "out": "Wirtz",
+     "in": "Alysson"
+    }
+   ],
    "current_hit": 0,
    "net_total": 919,
    "hits_total": 12,
@@ -1796,8 +1781,12 @@
    },
    "transfers": [
     {
-     "out": "Justin",
-     "in": "Bogle"
+     "out": "Isak",
+     "in": "Calvert-Lewin"
+    },
+    {
+     "out": "Calafiori",
+     "in": "Gabriel"
     }
    ],
    "current_hit": 0,
@@ -1811,7 +1800,8 @@
    "team": "Palmergeddon",
    "chips": {
     "11": "wildcard",
-    "15": "freehit"
+    "15": "freehit",
+    "17": "bboost"
    },
    "gws": {
     "1": {
@@ -1911,7 +1901,16 @@
      "bench": 29
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Van Hecke",
+     "in": "Jacquet"
+    },
+    {
+     "out": "N.Jackson",
+     "in": "Jo\u00e3o Pedro"
+    }
+   ],
    "current_hit": 0,
    "net_total": 904,
    "hits_total": 4,
@@ -2025,20 +2024,7 @@
      "bench": 5
     }
    },
-   "transfers": [
-    {
-     "out": "Barnes",
-     "in": "\u00d8degaard"
-    },
-    {
-     "out": "Konsa",
-     "in": "Vuskovic"
-    },
-    {
-     "out": "Van Hecke",
-     "in": "Mendy"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 844,
    "hits_total": 44,
@@ -2149,40 +2135,7 @@
      "bench": 22
     }
    },
-   "transfers": [
-    {
-     "out": "Gro\u00df",
-     "in": "Gomez"
-    },
-    {
-     "out": "Van Hecke",
-     "in": "Hill"
-    },
-    {
-     "out": "Isak",
-     "in": "Calvert-Lewin"
-    },
-    {
-     "out": "N.Jackson",
-     "in": "Haaland"
-    },
-    {
-     "out": "Barnes",
-     "in": "Gro\u00df"
-    },
-    {
-     "out": "Doku",
-     "in": "Lewis-Potter"
-    },
-    {
-     "out": "Rice",
-     "in": "\u00d8degaard"
-    },
-    {
-     "out": "Verbruggen",
-     "in": "Tzolakis"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 832,
    "hits_total": 40,
