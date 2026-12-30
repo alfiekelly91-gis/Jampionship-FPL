@@ -1,7 +1,7 @@
 {
  "league": "Jampionship",
- "updated": "2026-12-28T17:49:36+00:00",
- "current_gw": 17,
+ "updated": "2026-12-30T15:10:20+00:00",
+ "current_gw": 18,
  "last_finished_gw": 17,
  "standings_order": [
   759016,
@@ -15,10 +15,10 @@
   4272162,
   7902918,
   4019345,
-  1233149,
-  3996800,
   7659022,
+  1233149,
   1889899,
+  3996800,
   8051156,
   2649985,
   1734808
@@ -30,7 +30,8 @@
    "team": "14Millionson",
    "chips": {
     "3": "3xc",
-    "4": "bboost"
+    "4": "bboost",
+    "18": "freehit"
    },
    "gws": {
     "1": {
@@ -136,7 +137,96 @@
      "bench": 30
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Barry",
+     "in": "Delap"
+    },
+    {
+     "out": "Gro\u00df",
+     "in": "O.Dango"
+    },
+    {
+     "out": "Silva",
+     "in": "Vuskovic"
+    },
+    {
+     "out": "Ajayi",
+     "in": "Davis"
+    },
+    {
+     "out": "Calvert-Lewin",
+     "in": "Barry"
+    },
+    {
+     "out": "O.Dango",
+     "in": "Rashford"
+    },
+    {
+     "out": "Balcombe",
+     "in": "Palmer"
+    },
+    {
+     "out": "Verbruggen",
+     "in": "Trafford"
+    },
+    {
+     "out": "Kelleher",
+     "in": "Verbruggen"
+    },
+    {
+     "out": "Verbruggen",
+     "in": "Kelleher"
+    },
+    {
+     "out": "Barnes",
+     "in": "B.Fernandes"
+    },
+    {
+     "out": "Muharemovi\u0107",
+     "in": "Ajayi"
+    },
+    {
+     "out": "Van Hecke",
+     "in": "Diop"
+    },
+    {
+     "out": "Hill",
+     "in": "Silva"
+    },
+    {
+     "out": "Kinsky",
+     "in": "Balcombe"
+    },
+    {
+     "out": "Jo\u00e3o Pedro",
+     "in": "Havertz"
+    },
+    {
+     "out": "Gomez",
+     "in": "O.Dango"
+    },
+    {
+     "out": "Raya",
+     "in": "Verbruggen"
+    },
+    {
+     "out": "N.Jackson",
+     "in": "Jo\u00e3o Pedro"
+    },
+    {
+     "out": "Wirtz",
+     "in": "Gomez"
+    },
+    {
+     "out": "Tavernier",
+     "in": "Rogers"
+    },
+    {
+     "out": "Trafford",
+     "in": "Raya"
+    }
+   ],
    "current_hit": 0,
    "net_total": 1134,
    "hits_total": 0,
@@ -148,7 +238,8 @@
    "team": "Sandy Toenails",
    "chips": {
     "1": "bboost",
-    "3": "3xc"
+    "3": "3xc",
+    "18": "freehit"
    },
    "gws": {
     "1": {
@@ -256,8 +347,28 @@
    },
    "transfers": [
     {
-     "out": "Calafiori",
-     "in": "Jacquet"
+     "out": "N.Jackson",
+     "in": "Jo\u00e3o Pedro"
+    },
+    {
+     "out": "Kinsky",
+     "in": "Palmer"
+    },
+    {
+     "out": "Tavernier",
+     "in": "Barnes"
+    },
+    {
+     "out": "\u00d8degaard",
+     "in": "B.Fernandes"
+    },
+    {
+     "out": "Wirtz",
+     "in": "Slater"
+    },
+    {
+     "out": "Jacquet",
+     "in": "Diop"
     }
    ],
    "current_hit": 0,
@@ -379,16 +490,7 @@
      "bench": 0
     }
    },
-   "transfers": [
-    {
-     "out": "Diop",
-     "in": "Kayode"
-    },
-    {
-     "out": "Walton",
-     "in": "Pickford"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1099,
    "hits_total": 0,
@@ -401,7 +503,8 @@
    "chips": {
     "3": "3xc",
     "6": "wildcard",
-    "17": "bboost"
+    "17": "bboost",
+    "18": "freehit"
    },
    "gws": {
     "1": {
@@ -509,12 +612,64 @@
    },
    "transfers": [
     {
-     "out": "N.Jackson",
-     "in": "Jo\u00e3o Pedro"
+     "out": "Bogle",
+     "in": "Elvedi"
     },
     {
-     "out": "Tavernier",
-     "in": "Manzambi"
+     "out": "Konsa",
+     "in": "Silva"
+    },
+    {
+     "out": "Davis",
+     "in": "Van den Berg"
+    },
+    {
+     "out": "Barry",
+     "in": "Thiago"
+    },
+    {
+     "out": "Kinsky",
+     "in": "Steele"
+    },
+    {
+     "out": "Jo\u00e3o Pedro",
+     "in": "Kusi-Asare"
+    },
+    {
+     "out": "Wirtz",
+     "in": "Rashford"
+    },
+    {
+     "out": "Gro\u00df",
+     "in": "Enzo"
+    },
+    {
+     "out": "\u00d8degaard",
+     "in": "B.Fernandes"
+    },
+    {
+     "out": "Manzambi",
+     "in": "Barnes"
+    },
+    {
+     "out": "Hill",
+     "in": "Bogle"
+    },
+    {
+     "out": "Vuskovic",
+     "in": "De Cuyper"
+    },
+    {
+     "out": "Calafiori",
+     "in": "Konsa"
+    },
+    {
+     "out": "Muharemovi\u0107",
+     "in": "Diop"
+    },
+    {
+     "out": "Raya",
+     "in": "Tzolakis"
     }
    ],
    "current_hit": 0,
@@ -529,7 +684,8 @@
    "chips": {
     "7": "wildcard",
     "10": "bboost",
-    "16": "3xc"
+    "16": "3xc",
+    "18": "freehit"
    },
    "gws": {
     "1": {
@@ -637,8 +793,56 @@
    },
    "transfers": [
     {
-     "out": "Tavernier",
-     "in": "O.Dango"
+     "out": "Hume",
+     "in": "Hall"
+    },
+    {
+     "out": "Jo\u00e3o Pedro",
+     "in": "Calvert-Lewin"
+    },
+    {
+     "out": "O.Dango",
+     "in": "Rudoni"
+    },
+    {
+     "out": "Hall",
+     "in": "Egan"
+    },
+    {
+     "out": "Gabriel",
+     "in": "O'Reilly"
+    },
+    {
+     "out": "\u00d8degaard",
+     "in": "B.Fernandes"
+    },
+    {
+     "out": "Tonali",
+     "in": "Yates"
+    },
+    {
+     "out": "Gro\u00df",
+     "in": "Barnes"
+    },
+    {
+     "out": "Trafford",
+     "in": "Steele"
+    },
+    {
+     "out": "Verbruggen",
+     "in": "Martinez"
+    },
+    {
+     "out": "Tarkowski",
+     "in": "Hall"
+    },
+    {
+     "out": "N.Jackson",
+     "in": "Thiago"
+    },
+    {
+     "out": "Evanilson",
+     "in": "Jo\u00e3o Pedro"
     }
    ],
    "current_hit": 0,
@@ -758,20 +962,7 @@
      "bench": 15
     }
    },
-   "transfers": [
-    {
-     "out": "Calafiori",
-     "in": "Jacquet"
-    },
-    {
-     "out": "Rudoni",
-     "in": "Rogers"
-    },
-    {
-     "out": "Evanilson",
-     "in": "Thiago"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1048,
    "hits_total": 4,
@@ -888,16 +1079,7 @@
      "bench": 3
     }
    },
-   "transfers": [
-    {
-     "out": "King",
-     "in": "Dowell"
-    },
-    {
-     "out": "Konsa",
-     "in": "Calafiori"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1044,
    "hits_total": 0,
@@ -1015,7 +1197,20 @@
      "bench": 17
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Tavernier",
+     "in": "Slater"
+    },
+    {
+     "out": "Wirtz",
+     "in": "Manzambi"
+    },
+    {
+     "out": "Gibbs-White",
+     "in": "B.Fernandes"
+    }
+   ],
    "current_hit": 0,
    "net_total": 1038,
    "hits_total": 0,
@@ -1134,12 +1329,7 @@
      "bench": 17
     }
    },
-   "transfers": [
-    {
-     "out": "Evanilson",
-     "in": "Thiago"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1015,
    "hits_total": 0,
@@ -1259,7 +1449,16 @@
      "bench": 17
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Evanilson",
+     "in": "Jo\u00e3o Pedro"
+    },
+    {
+     "out": "Raya",
+     "in": "Trafford"
+    }
+   ],
    "current_hit": 0,
    "net_total": 1014,
    "hits_total": 4,
@@ -1379,262 +1578,20 @@
      "bench": 5
     }
    },
-   "transfers": [],
-   "current_hit": 0,
-   "net_total": 997,
-   "hits_total": 0,
-   "losses": 2
-  },
-  {
-   "id": 1233149,
-   "manager": "John Startin",
-   "team": "Startin XI",
-   "chips": {
-    "9": "wildcard",
-    "11": "bboost"
-   },
-   "gws": {
-    "1": {
-     "gross": 72,
-     "hit": 0,
-     "net": 72,
-     "bench": 3
-    },
-    "2": {
-     "gross": 84,
-     "hit": 0,
-     "net": 84,
-     "bench": 3
-    },
-    "3": {
-     "gross": 62,
-     "hit": 0,
-     "net": 62,
-     "bench": 10
-    },
-    "4": {
-     "gross": 80,
-     "hit": 0,
-     "net": 80,
-     "bench": 9
-    },
-    "5": {
-     "gross": 41,
-     "hit": 0,
-     "net": 41,
-     "bench": 2
-    },
-    "6": {
-     "gross": 70,
-     "hit": 0,
-     "net": 70,
-     "bench": 5
-    },
-    "7": {
-     "gross": 62,
-     "hit": 0,
-     "net": 62,
-     "bench": 3
-    },
-    "8": {
-     "gross": 31,
-     "hit": 0,
-     "net": 31,
-     "bench": 9
-    },
-    "9": {
-     "gross": 73,
-     "hit": 0,
-     "net": 73,
-     "bench": 6
-    },
-    "10": {
-     "gross": 46,
-     "hit": 0,
-     "net": 46,
-     "bench": 8
-    },
-    "11": {
-     "gross": 66,
-     "hit": 0,
-     "net": 66,
-     "bench": 0
-    },
-    "12": {
-     "gross": 51,
-     "hit": 0,
-     "net": 51,
-     "bench": 13
-    },
-    "13": {
-     "gross": 54,
-     "hit": 0,
-     "net": 54,
-     "bench": 9
-    },
-    "14": {
-     "gross": 33,
-     "hit": 0,
-     "net": 33,
-     "bench": 15
-    },
-    "15": {
-     "gross": 42,
-     "hit": 0,
-     "net": 42,
-     "bench": 12
-    },
-    "16": {
-     "gross": 79,
-     "hit": 0,
-     "net": 79,
-     "bench": 25
-    },
-    "17": {
-     "gross": 51,
-     "hit": 0,
-     "net": 51,
-     "bench": 10
-    }
-   },
    "transfers": [
     {
-     "out": "Rogers",
-     "in": "Alysson"
-    }
-   ],
-   "current_hit": 0,
-   "net_total": 997,
-   "hits_total": 0,
-   "losses": 2
-  },
-  {
-   "id": 3996800,
-   "manager": "Joel Hawkins",
-   "team": "McGinn & Tonic \ufffd",
-   "chips": {
-    "4": "bboost",
-    "8": "3xc",
-    "15": "wildcard"
-   },
-   "gws": {
-    "1": {
-     "gross": 62,
-     "hit": 0,
-     "net": 62,
-     "bench": 5
+     "out": "Mateta",
+     "in": "N.Jackson"
     },
-    "2": {
-     "gross": 82,
-     "hit": 0,
-     "net": 82,
-     "bench": 7
-    },
-    "3": {
-     "gross": 47,
-     "hit": 4,
-     "net": 43,
-     "bench": 26
-    },
-    "4": {
-     "gross": 105,
-     "hit": 0,
-     "net": 105,
-     "bench": 0
-    },
-    "5": {
-     "gross": 51,
-     "hit": 0,
-     "net": 51,
-     "bench": 2
-    },
-    "6": {
-     "gross": 65,
-     "hit": 0,
-     "net": 65,
-     "bench": 10
-    },
-    "7": {
-     "gross": 56,
-     "hit": 0,
-     "net": 56,
-     "bench": 6
-    },
-    "8": {
-     "gross": 56,
-     "hit": 0,
-     "net": 56,
-     "bench": 17
-    },
-    "9": {
-     "gross": 48,
-     "hit": 0,
-     "net": 48,
-     "bench": 5
-    },
-    "10": {
-     "gross": 49,
-     "hit": 0,
-     "net": 49,
-     "bench": 2
-    },
-    "11": {
-     "gross": 50,
-     "hit": 4,
-     "net": 46,
-     "bench": 11
-    },
-    "12": {
-     "gross": 41,
-     "hit": 0,
-     "net": 41,
-     "bench": 9
-    },
-    "13": {
-     "gross": 44,
-     "hit": 4,
-     "net": 40,
-     "bench": 6
-    },
-    "14": {
-     "gross": 44,
-     "hit": 0,
-     "net": 44,
-     "bench": 17
-    },
-    "15": {
-     "gross": 44,
-     "hit": 0,
-     "net": 44,
-     "bench": 11
-    },
-    "16": {
-     "gross": 87,
-     "hit": 0,
-     "net": 87,
-     "bench": 8
-    },
-    "17": {
-     "gross": 63,
-     "hit": 0,
-     "net": 63,
-     "bench": 19
-    }
-   },
-   "transfers": [
     {
      "out": "Tavernier",
-     "in": "O.Dango"
-    },
-    {
-     "out": "Wirtz",
-     "in": "Alysson"
+     "in": "\u00d8degaard"
     }
    ],
    "current_hit": 0,
-   "net_total": 982,
-   "hits_total": 12,
-   "losses": 0
+   "net_total": 997,
+   "hits_total": 0,
+   "losses": 2
   },
   {
    "id": 7659022,
@@ -1756,13 +1713,132 @@
    "losses": 1
   },
   {
+   "id": 1233149,
+   "manager": "John Startin",
+   "team": "Startin XI",
+   "chips": {
+    "9": "wildcard",
+    "11": "bboost"
+   },
+   "gws": {
+    "1": {
+     "gross": 72,
+     "hit": 0,
+     "net": 72,
+     "bench": 3
+    },
+    "2": {
+     "gross": 84,
+     "hit": 0,
+     "net": 84,
+     "bench": 3
+    },
+    "3": {
+     "gross": 62,
+     "hit": 0,
+     "net": 62,
+     "bench": 10
+    },
+    "4": {
+     "gross": 80,
+     "hit": 0,
+     "net": 80,
+     "bench": 9
+    },
+    "5": {
+     "gross": 41,
+     "hit": 0,
+     "net": 41,
+     "bench": 2
+    },
+    "6": {
+     "gross": 70,
+     "hit": 0,
+     "net": 70,
+     "bench": 5
+    },
+    "7": {
+     "gross": 62,
+     "hit": 0,
+     "net": 62,
+     "bench": 3
+    },
+    "8": {
+     "gross": 31,
+     "hit": 0,
+     "net": 31,
+     "bench": 9
+    },
+    "9": {
+     "gross": 73,
+     "hit": 0,
+     "net": 73,
+     "bench": 6
+    },
+    "10": {
+     "gross": 46,
+     "hit": 0,
+     "net": 46,
+     "bench": 8
+    },
+    "11": {
+     "gross": 66,
+     "hit": 0,
+     "net": 66,
+     "bench": 0
+    },
+    "12": {
+     "gross": 51,
+     "hit": 0,
+     "net": 51,
+     "bench": 13
+    },
+    "13": {
+     "gross": 54,
+     "hit": 0,
+     "net": 54,
+     "bench": 9
+    },
+    "14": {
+     "gross": 33,
+     "hit": 0,
+     "net": 33,
+     "bench": 15
+    },
+    "15": {
+     "gross": 42,
+     "hit": 0,
+     "net": 42,
+     "bench": 12
+    },
+    "16": {
+     "gross": 79,
+     "hit": 0,
+     "net": 79,
+     "bench": 25
+    },
+    "17": {
+     "gross": 51,
+     "hit": 0,
+     "net": 51,
+     "bench": 10
+    }
+   },
+   "transfers": [],
+   "current_hit": 0,
+   "net_total": 997,
+   "hits_total": 0,
+   "losses": 2
+  },
+  {
    "id": 1889899,
    "manager": "Ben Hoblyn",
    "team": "Palmergeddon",
    "chips": {
     "11": "wildcard",
     "15": "freehit",
-    "17": "bboost"
+    "17": "bboost",
+    "18": "3xc"
    },
    "gws": {
     "1": {
@@ -1870,18 +1946,142 @@
    },
    "transfers": [
     {
-     "out": "Van Hecke",
-     "in": "Jacquet"
+     "out": "Jo\u00e3o Pedro",
+     "in": "Haaland"
     },
     {
-     "out": "N.Jackson",
-     "in": "Jo\u00e3o Pedro"
+     "out": "Gabriel",
+     "in": "Ajer"
     }
    ],
-   "current_hit": 0,
+   "current_hit": 4,
    "net_total": 977,
    "hits_total": 4,
    "losses": 1
+  },
+  {
+   "id": 3996800,
+   "manager": "Joel Hawkins",
+   "team": "McGinn & Tonic \ufffd",
+   "chips": {
+    "4": "bboost",
+    "8": "3xc",
+    "15": "wildcard"
+   },
+   "gws": {
+    "1": {
+     "gross": 62,
+     "hit": 0,
+     "net": 62,
+     "bench": 5
+    },
+    "2": {
+     "gross": 82,
+     "hit": 0,
+     "net": 82,
+     "bench": 7
+    },
+    "3": {
+     "gross": 47,
+     "hit": 4,
+     "net": 43,
+     "bench": 26
+    },
+    "4": {
+     "gross": 105,
+     "hit": 0,
+     "net": 105,
+     "bench": 0
+    },
+    "5": {
+     "gross": 51,
+     "hit": 0,
+     "net": 51,
+     "bench": 2
+    },
+    "6": {
+     "gross": 65,
+     "hit": 0,
+     "net": 65,
+     "bench": 10
+    },
+    "7": {
+     "gross": 56,
+     "hit": 0,
+     "net": 56,
+     "bench": 6
+    },
+    "8": {
+     "gross": 56,
+     "hit": 0,
+     "net": 56,
+     "bench": 17
+    },
+    "9": {
+     "gross": 48,
+     "hit": 0,
+     "net": 48,
+     "bench": 5
+    },
+    "10": {
+     "gross": 49,
+     "hit": 0,
+     "net": 49,
+     "bench": 2
+    },
+    "11": {
+     "gross": 50,
+     "hit": 4,
+     "net": 46,
+     "bench": 11
+    },
+    "12": {
+     "gross": 41,
+     "hit": 0,
+     "net": 41,
+     "bench": 9
+    },
+    "13": {
+     "gross": 44,
+     "hit": 4,
+     "net": 40,
+     "bench": 6
+    },
+    "14": {
+     "gross": 44,
+     "hit": 0,
+     "net": 44,
+     "bench": 17
+    },
+    "15": {
+     "gross": 44,
+     "hit": 0,
+     "net": 44,
+     "bench": 11
+    },
+    "16": {
+     "gross": 87,
+     "hit": 0,
+     "net": 87,
+     "bench": 8
+    },
+    "17": {
+     "gross": 63,
+     "hit": 0,
+     "net": 63,
+     "bench": 19
+    }
+   },
+   "transfers": [
+    {
+     "out": "Gibbs-White",
+     "in": "Neto"
+    }
+   ],
+   "current_hit": 0,
+   "net_total": 982,
+   "hits_total": 12,
+   "losses": 0
   },
   {
    "id": 8051156,
@@ -1999,12 +2199,8 @@
    },
    "transfers": [
     {
-     "out": "Isak",
-     "in": "Calvert-Lewin"
-    },
-    {
-     "out": "Calafiori",
-     "in": "Gabriel"
+     "out": "Tavernier",
+     "in": "Barnes"
     }
    ],
    "current_hit": 0,
@@ -2126,8 +2322,21 @@
      "bench": 6
     }
    },
-   "transfers": [],
-   "current_hit": 0,
+   "transfers": [
+    {
+     "out": "Evanilson",
+     "in": "Jo\u00e3o Pedro"
+    },
+    {
+     "out": "Tavernier",
+     "in": "Slater"
+    },
+    {
+     "out": "Mbeumo",
+     "in": "Rogers"
+    }
+   ],
+   "current_hit": 4,
    "net_total": 903,
    "hits_total": 44,
    "losses": 2
@@ -2137,7 +2346,8 @@
    "manager": "Cliff Lau",
    "team": "fcgonads",
    "chips": {
-    "16": "wildcard"
+    "16": "wildcard",
+    "18": "3xc"
    },
    "gws": {
     "1": {
