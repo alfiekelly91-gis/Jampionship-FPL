@@ -1,13 +1,13 @@
 {
  "league": "Jampionship",
- "updated": "2026-12-31T15:18:19+00:00",
- "current_gw": 18,
+ "updated": "2027-01-01T20:32:05+00:00",
+ "current_gw": 19,
  "last_finished_gw": 18,
  "standings_order": [
   759016,
   2746130,
-  5794151,
   7005731,
+  5794151,
   8703592,
   1331849,
   6377535,
@@ -31,7 +31,8 @@
    "chips": {
     "3": "3xc",
     "4": "bboost",
-    "18": "freehit"
+    "18": "freehit",
+    "19": "wildcard"
    },
    "gws": {
     "1": {
@@ -145,92 +146,20 @@
    },
    "transfers": [
     {
-     "out": "Barry",
-     "in": "Delap"
-    },
-    {
-     "out": "Gro\u00df",
-     "in": "O.Dango"
-    },
-    {
-     "out": "Silva",
-     "in": "Vuskovic"
-    },
-    {
-     "out": "Ajayi",
-     "in": "Davis"
-    },
-    {
-     "out": "Calvert-Lewin",
-     "in": "Barry"
-    },
-    {
-     "out": "O.Dango",
-     "in": "Rashford"
-    },
-    {
-     "out": "Balcombe",
-     "in": "Palmer"
-    },
-    {
-     "out": "Verbruggen",
-     "in": "Trafford"
-    },
-    {
-     "out": "Kelleher",
-     "in": "Verbruggen"
-    },
-    {
-     "out": "Verbruggen",
-     "in": "Kelleher"
-    },
-    {
      "out": "Barnes",
-     "in": "B.Fernandes"
-    },
-    {
-     "out": "Muharemovi\u0107",
-     "in": "Ajayi"
-    },
-    {
-     "out": "Van Hecke",
-     "in": "Diop"
-    },
-    {
-     "out": "Hill",
-     "in": "Silva"
-    },
-    {
-     "out": "Kinsky",
-     "in": "Balcombe"
-    },
-    {
-     "out": "Jo\u00e3o Pedro",
-     "in": "Havertz"
-    },
-    {
-     "out": "Gomez",
-     "in": "O.Dango"
-    },
-    {
-     "out": "Raya",
-     "in": "Verbruggen"
+     "in": "Szoboszlai"
     },
     {
      "out": "N.Jackson",
      "in": "Jo\u00e3o Pedro"
     },
     {
-     "out": "Wirtz",
-     "in": "Gomez"
+     "out": "Hill",
+     "in": "Silva"
     },
     {
      "out": "Tavernier",
      "in": "Rogers"
-    },
-    {
-     "out": "Trafford",
-     "in": "Raya"
     }
    ],
    "current_hit": 0,
@@ -357,160 +286,9 @@
      "bench": 10
     }
    },
-   "transfers": [
-    {
-     "out": "N.Jackson",
-     "in": "Jo\u00e3o Pedro"
-    },
-    {
-     "out": "Kinsky",
-     "in": "Palmer"
-    },
-    {
-     "out": "Tavernier",
-     "in": "Barnes"
-    },
-    {
-     "out": "\u00d8degaard",
-     "in": "B.Fernandes"
-    },
-    {
-     "out": "Wirtz",
-     "in": "Slater"
-    },
-    {
-     "out": "Jacquet",
-     "in": "Diop"
-    }
-   ],
-   "current_hit": 0,
-   "net_total": 1178,
-   "hits_total": 0,
-   "losses": 0
-  },
-  {
-   "id": 5794151,
-   "manager": "Liam Parsons",
-   "team": "Bring Blatter Back",
-   "chips": {
-    "3": "3xc",
-    "6": "wildcard",
-    "14": "freehit",
-    "17": "bboost"
-   },
-   "gws": {
-    "1": {
-     "gross": 44,
-     "hit": 0,
-     "net": 44,
-     "bench": 10
-    },
-    "2": {
-     "gross": 128,
-     "hit": 0,
-     "net": 128,
-     "bench": 11
-    },
-    "3": {
-     "gross": 60,
-     "hit": 0,
-     "net": 60,
-     "bench": 9
-    },
-    "4": {
-     "gross": 79,
-     "hit": 0,
-     "net": 79,
-     "bench": 11
-    },
-    "5": {
-     "gross": 49,
-     "hit": 0,
-     "net": 49,
-     "bench": 2
-    },
-    "6": {
-     "gross": 80,
-     "hit": 0,
-     "net": 80,
-     "bench": 5
-    },
-    "7": {
-     "gross": 80,
-     "hit": 0,
-     "net": 80,
-     "bench": 7
-    },
-    "8": {
-     "gross": 47,
-     "hit": 0,
-     "net": 47,
-     "bench": 9
-    },
-    "9": {
-     "gross": 75,
-     "hit": 0,
-     "net": 75,
-     "bench": 10
-    },
-    "10": {
-     "gross": 59,
-     "hit": 0,
-     "net": 59,
-     "bench": 13
-    },
-    "11": {
-     "gross": 37,
-     "hit": 0,
-     "net": 37,
-     "bench": 5
-    },
-    "12": {
-     "gross": 53,
-     "hit": 0,
-     "net": 53,
-     "bench": 20
-    },
-    "13": {
-     "gross": 38,
-     "hit": 0,
-     "net": 38,
-     "bench": 7
-    },
-    "14": {
-     "gross": 57,
-     "hit": 0,
-     "net": 57,
-     "bench": 5
-    },
-    "15": {
-     "gross": 46,
-     "hit": 0,
-     "net": 46,
-     "bench": 20
-    },
-    "16": {
-     "gross": 84,
-     "hit": 0,
-     "net": 84,
-     "bench": 4
-    },
-    "17": {
-     "gross": 83,
-     "hit": 0,
-     "net": 83,
-     "bench": 0
-    },
-    "18": {
-     "gross": 54,
-     "hit": 0,
-     "net": 54,
-     "bench": 10
-    }
-   },
    "transfers": [],
    "current_hit": 0,
-   "net_total": 1153,
+   "net_total": 1178,
    "hits_total": 0,
    "losses": 0
   },
@@ -636,64 +414,151 @@
    },
    "transfers": [
     {
-     "out": "Bogle",
-     "in": "Elvedi"
-    },
-    {
-     "out": "Konsa",
-     "in": "Silva"
-    },
-    {
-     "out": "Davis",
-     "in": "Van den Berg"
-    },
-    {
      "out": "Barry",
-     "in": "Thiago"
-    },
-    {
-     "out": "Kinsky",
-     "in": "Steele"
-    },
-    {
-     "out": "Jo\u00e3o Pedro",
-     "in": "Kusi-Asare"
-    },
-    {
-     "out": "Wirtz",
-     "in": "Rashford"
-    },
-    {
-     "out": "Gro\u00df",
-     "in": "Enzo"
-    },
-    {
-     "out": "\u00d8degaard",
-     "in": "B.Fernandes"
-    },
-    {
-     "out": "Manzambi",
-     "in": "Barnes"
+     "in": "Calvert-Lewin"
     },
     {
      "out": "Hill",
-     "in": "Bogle"
+     "in": "Hall"
+    }
+   ],
+   "current_hit": 0,
+   "net_total": 1153,
+   "hits_total": 0,
+   "losses": 0
+  },
+  {
+   "id": 5794151,
+   "manager": "Liam Parsons",
+   "team": "Bring Blatter Back",
+   "chips": {
+    "3": "3xc",
+    "6": "wildcard",
+    "14": "freehit",
+    "17": "bboost"
+   },
+   "gws": {
+    "1": {
+     "gross": 44,
+     "hit": 0,
+     "net": 44,
+     "bench": 10
+    },
+    "2": {
+     "gross": 128,
+     "hit": 0,
+     "net": 128,
+     "bench": 11
+    },
+    "3": {
+     "gross": 60,
+     "hit": 0,
+     "net": 60,
+     "bench": 9
+    },
+    "4": {
+     "gross": 79,
+     "hit": 0,
+     "net": 79,
+     "bench": 11
+    },
+    "5": {
+     "gross": 49,
+     "hit": 0,
+     "net": 49,
+     "bench": 2
+    },
+    "6": {
+     "gross": 80,
+     "hit": 0,
+     "net": 80,
+     "bench": 5
+    },
+    "7": {
+     "gross": 80,
+     "hit": 0,
+     "net": 80,
+     "bench": 7
+    },
+    "8": {
+     "gross": 47,
+     "hit": 0,
+     "net": 47,
+     "bench": 9
+    },
+    "9": {
+     "gross": 75,
+     "hit": 0,
+     "net": 75,
+     "bench": 10
+    },
+    "10": {
+     "gross": 59,
+     "hit": 0,
+     "net": 59,
+     "bench": 13
+    },
+    "11": {
+     "gross": 37,
+     "hit": 0,
+     "net": 37,
+     "bench": 5
+    },
+    "12": {
+     "gross": 53,
+     "hit": 0,
+     "net": 53,
+     "bench": 20
+    },
+    "13": {
+     "gross": 38,
+     "hit": 0,
+     "net": 38,
+     "bench": 7
+    },
+    "14": {
+     "gross": 57,
+     "hit": 0,
+     "net": 57,
+     "bench": 5
+    },
+    "15": {
+     "gross": 46,
+     "hit": 0,
+     "net": 46,
+     "bench": 20
+    },
+    "16": {
+     "gross": 84,
+     "hit": 0,
+     "net": 84,
+     "bench": 4
+    },
+    "17": {
+     "gross": 83,
+     "hit": 0,
+     "net": 83,
+     "bench": 0
+    },
+    "18": {
+     "gross": 54,
+     "hit": 0,
+     "net": 54,
+     "bench": 10
+    }
+   },
+   "transfers": [
+    {
+     "out": "N.Jackson",
+     "in": "Jo\u00e3o Pedro"
     },
     {
-     "out": "Vuskovic",
-     "in": "De Cuyper"
+     "out": "Pickford",
+     "in": "Kinsky"
     },
     {
      "out": "Calafiori",
-     "in": "Konsa"
-    },
-    {
-     "out": "Muharemovi\u0107",
-     "in": "Diop"
-    },
-    {
-     "out": "Raya",
-     "in": "Tzolakis"
+     "in": "Jacquet"
     }
    ],
    "current_hit": 0,
@@ -819,7 +684,12 @@
      "bench": 27
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Gibbs-White",
+     "in": "\u00d8degaard"
+    }
+   ],
    "current_hit": 0,
    "net_total": 1146,
    "hits_total": 4,
@@ -947,52 +817,8 @@
    },
    "transfers": [
     {
-     "out": "Hume",
-     "in": "Hall"
-    },
-    {
-     "out": "Jo\u00e3o Pedro",
-     "in": "Calvert-Lewin"
-    },
-    {
-     "out": "O.Dango",
-     "in": "Rudoni"
-    },
-    {
-     "out": "Hall",
-     "in": "Egan"
-    },
-    {
-     "out": "Gabriel",
-     "in": "O'Reilly"
-    },
-    {
-     "out": "\u00d8degaard",
-     "in": "B.Fernandes"
-    },
-    {
-     "out": "Tonali",
-     "in": "Yates"
-    },
-    {
-     "out": "Gro\u00df",
-     "in": "Barnes"
-    },
-    {
-     "out": "Trafford",
-     "in": "Steele"
-    },
-    {
-     "out": "Verbruggen",
-     "in": "Martinez"
-    },
-    {
      "out": "Tarkowski",
-     "in": "Hall"
-    },
-    {
-     "out": "N.Jackson",
-     "in": "Thiago"
+     "in": "Van Hecke"
     },
     {
      "out": "Evanilson",
@@ -1122,20 +948,7 @@
      "bench": 6
     }
    },
-   "transfers": [
-    {
-     "out": "Tavernier",
-     "in": "Slater"
-    },
-    {
-     "out": "Wirtz",
-     "in": "Manzambi"
-    },
-    {
-     "out": "Gibbs-White",
-     "in": "B.Fernandes"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1111,
    "hits_total": 0,
@@ -1383,7 +1196,16 @@
      "bench": 10
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Henderson",
+     "in": "Adams"
+    },
+    {
+     "out": "Tavernier",
+     "in": "\u00d8degaard"
+    }
+   ],
    "current_hit": 0,
    "net_total": 1087,
    "hits_total": 0,
@@ -1509,16 +1331,7 @@
      "bench": 8
     }
    },
-   "transfers": [
-    {
-     "out": "Evanilson",
-     "in": "Jo\u00e3o Pedro"
-    },
-    {
-     "out": "Raya",
-     "in": "Trafford"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1066,
    "hits_total": 4,
@@ -1642,7 +1455,16 @@
      "bench": 16
     }
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "out": "Gro\u00df",
+     "in": "B.Fernandes"
+    },
+    {
+     "out": "Hill",
+     "in": "Elvedi"
+    }
+   ],
    "current_hit": 0,
    "net_total": 1055,
    "hits_total": 0,
@@ -1768,12 +1590,7 @@
      "bench": 15
     }
    },
-   "transfers": [
-    {
-     "out": "Tavernier",
-     "in": "Barnes"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1049,
    "hits_total": 0,
@@ -1901,12 +1718,8 @@
    },
    "transfers": [
     {
-     "out": "Mateta",
-     "in": "N.Jackson"
-    },
-    {
-     "out": "Tavernier",
-     "in": "\u00d8degaard"
+     "out": "Leno",
+     "in": "Trafford"
     }
    ],
    "current_hit": 0,
@@ -2034,17 +1847,8 @@
      "bench": 12
     }
    },
-   "transfers": [
-    {
-     "out": "Jo\u00e3o Pedro",
-     "in": "Haaland"
-    },
-    {
-     "out": "Gabriel",
-     "in": "Ajer"
-    }
-   ],
-   "current_hit": 4,
+   "transfers": [],
+   "current_hit": 0,
    "net_total": 1040,
    "hits_total": 8,
    "losses": 1
@@ -2293,12 +2097,7 @@
      "bench": 13
     }
    },
-   "transfers": [
-    {
-     "out": "Gibbs-White",
-     "in": "Neto"
-    }
-   ],
+   "transfers": [],
    "current_hit": 0,
    "net_total": 1023,
    "hits_total": 12,
@@ -2426,19 +2225,11 @@
    },
    "transfers": [
     {
-     "out": "Evanilson",
-     "in": "Jo\u00e3o Pedro"
-    },
-    {
-     "out": "Tavernier",
-     "in": "Slater"
-    },
-    {
-     "out": "Mbeumo",
-     "in": "Rogers"
+     "out": "Calafiori",
+     "in": "Jacquet"
     }
    ],
-   "current_hit": 4,
+   "current_hit": 0,
    "net_total": 973,
    "hits_total": 48,
    "losses": 2
@@ -2449,7 +2240,8 @@
    "team": "fcgonads",
    "chips": {
     "16": "wildcard",
-    "18": "3xc"
+    "18": "3xc",
+    "19": "bboost"
    },
    "gws": {
     "1": {
